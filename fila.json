@@ -103,7 +103,13 @@
     "video_yt": "videos/2026-12-02-caixa-dagua-yt.mp4",
     "thumb": "videos/2026-12-02-caixa-dagua-thumb.jpg",
     "cover_ms": 13733,
-    "publicado": false
+    "publicado": true,
+    "publicado_em": "2026-12-02T22:39Z",
+    "yt_ok": true,
+    "yt_execution": "a7cc10a421f443038e104fa15c8d19d4",
+    "ig_ok": true,
+    "ig_id": "18077992451772134",
+    "ig_permalink": "https://www.instagram.com/reel/DgdpVZ7Rckd/"
   },
   {
     "data": "2026-12-02",
