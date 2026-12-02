@@ -12,13 +12,9 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **27/11/2026 (sex)** — Muro de arrimo em corte: muro fino tomba, empuxo, sapata, chuva (água pode até dobrar o empuxo — Atitus), brita + manta + cano furado (dreno), barbacãs (38 s, `projetos/2026-11-27-muro-de-arrimo`). Fontes reconferidas 27/11: Atitus (empuxo dobra), USP e-disciplinas (drenagem), Lar Pontual.
 - **27/11/2026 (sex)** — Ponte Rio–Niterói: ponte baixa (navio bate), meio sobe (60 m livres pedidos pela Marinha), aviões do Santos Dumont limitam (~72 m), vão de ~300 m sem apoio, aço: viga-caixão (35 s, `projetos/2026-11-27-ponte-rio-niteroi`). Números reconferidos 27/11: 13,29 km, ponto mais alto 72 m, vão central ~300 m em viga-caixão metálica (engenharia360, Olhar Digital, UAI); 60 m/72 m (Revista do Clube Naval).
 - **02/12/2026 (qua)** — Caixa d'água: gancho da caixa transbordando, água direto da rua falta, caixa no chão só pinga, no alto o peso empurra, 1.000 L = 1 tonelada, laje enverga, base em cima da parede, boia, boia trava, ladrão mais grosso (39 s, `projetos/2026-12-02-caixa-dagua`). Números reconferidos 02/12: 1.000 L ≈ 1 t (Brasilit, Olhar Digital), ladrão maior que a entrada (Brasilit: entrada 25 mm/¾", extravasor 32 mm/1").
+- **02/12/2026 (qua)** — Itaipu: concreto jogado no rio é levado, canal de desvio de 2 km na rocha, ensecadeiras e leito seco, barragem em blocos, empurrão da água × peso (196 m), comportas e lago, condutos forçados, 20 turbinas, metade 50 Hz (Paraguai) e metade 60 Hz (Brasil) (50 s, `projetos/2026-12-02-itaipu`). Números reconferidos 02/12: 196 m, 20 × 700 MW, 10 em 50 Hz + 10 em 60 Hz (Itaipu Binacional); canal de desvio 2 km × 150 m × 90 m, aberto em out/1978 (Rádio Cultura Foz, UAI, ABC Color).
 
 ## Próximos
-
-### 6. Usina de Itaipu (grande obra, sex)
-Corrente: rio gigante → represar → barragem de terra não aguenta → concreto em blocos → desviar o rio antes (canal de desvio) → água desce por tubos (condutos forçados) → turbinas → metade para cada país → frequências diferentes.
-- ✅ 196 m de altura máxima; ✅ 20 unidades de 700 MW = 14.000 MW; ✅ 10 unidades em 50 Hz (Paraguai) e 10 em 60 Hz (Brasil) — Itaipu Binacional; ✅ ~12,3–12,6 milhões de m³ de concreto (dizer "mais de 12 milhões"); ⚠️ comprimento total varia 7,2–7,9 km conforme inclui diques (dizer "quase 8 km com os diques").
-Fontes: https://www.itaipu.gov.br/sites/default/files/af_df/1702_022_atualizacao_revista_IB_2017_digital_b.pdf · https://www.tribunapr.com.br/noticias/itaipu-inaugura-em-2006-duas-ultimas-turbinas/amp/
 
 ### 8. Fundação da casa — sapata e baldrame (casa, qua)
 Corrente: parede direto na terra afunda/racha → vala com **lastro de concreto magro** → **sapata** alarga o apoio → paredes soltas → **viga baldrame** amarra tudo → água do chão sobe pela parede (capilaridade) → **impermeabilização** do baldrame → "É por isso que parede velha fica com mancha e bolha de tinta perto do chão".
@@ -34,3 +30,27 @@ Fontes: https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso
 Corrente: terreno de areia perto do mar → prédio de 290 m pesa demais → estacas profundas (o atrito do solo segura, não a rocha) → vento lá em cima → núcleo de concreto rígido → elevador rápido.
 - ✅ 290 m, 84 pavimentos (70 habitáveis); ✅ edifício mais alto do Brasil; ⚠️ estacas a 34 m "sem chegar na rocha" (uma reportagem NSC) — reconfirmar com a construtora/CTBUH antes.
 Fontes: https://engenharia360.com/one-tower-predio-mais-alto-do-brasil/ · https://www.nsctotal.com.br/?p=6670744
+
+### 11. Telhado de telha colonial (casa)
+Corrente: telhado reto empoça → inclinar → telha escorrega/vento levanta → ripas e caibros (a "grade") → tesoura (triângulo) segura o peso sem empurrar a parede → beiral joga a água longe da parede → cumeeira fecha o topo.
+- ✅ Telha colonial pede inclinação mínima de cerca de 30% (USP e-disciplinas, Coberturas; algumas fontes citam 25% mínimo/30% recomendado — dizer "uns 30%").
+Fontes: https://edisciplinas.usp.br/pluginfile.php/3383982/mod_resource/content/0/2017%20Coberturas%20-%20Resumo.pdf
+
+### 12. Pingadeira da janela (casa)
+Corrente: chuva escorre pela parede embaixo da janela → mancha preta/bolor em "bigode" → peitoril reto não resolve → peitoril que sai para fora da parede → sulco embaixo (a PINGADEIRA) faz a gota cair longe → parede limpa. Sem números (só física visível).
+
+### 13. Chapisco e reboco (casa)
+Corrente: reboco direto no tijolo liso descola → CHAPISCO (argamassa jogada com força, áspera) dá "garra" → emboço/reboco por cima → tempo de cura entre camadas → pintura. ⚠️ espessuras da NBR 13749 não conferidas — não citar número.
+
+### 14. Cristo Redentor (grande obra)
+Corrente: estátua no alto do morro → vento e raios → esqueleto de concreto armado por dentro (não é pedra maciça) → braços de 28 m em balanço → pele de mosaico de pedra-sabão em triângulos → para-raios.
+- ✅ 30 m de estátua + 8 m de pedestal, braços de 28 m, ~1.145 t, concreto armado coberto de pedra-sabão, inaugurado em 12/10/1931 (Wikipedia/Structurae, National Geographic Brasil, Agência Brasil; algumas fontes divergem no peso — dizer "mais de mil toneladas").
+Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-franca-confira-essa-e-outras-curiosidades-sobre-o-cristo-redentor · https://structurae.net/en/structures/christ-the-redeemer
+
+### 15. Ponte estaiada de São Paulo (Octavio Frias de Oliveira) (grande obra)
+Corrente: rio Pinheiros sem lugar para pilares no meio → pendurar a pista em cabos (estais) → um mastro só, em X, segura duas pistas curvas → cabos dos dois lados se equilibram → 144 estais amarelos.
+- ✅ Mastro de 138 m em X, 144 estais, duas pistas em curva no mesmo mastro, inaugurada em maio/2008 (Prefeitura de SP, Confea, Wikipedia).
+Fontes: https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744 · https://confea.org.br/sites/default/files/antigos/InovacaoTecnologicaDesenvolvimentoNacional.pdf
+
+### 16. Junta de dilatação no piso/calçada (casa)
+Corrente: calçada inteira de concreto → sol esquenta, concreto cresce → racha sozinha → cortar em quadros → JUNTA (fresta com borracha/mastique) deixa crescer sem rachar → é por isso que a calçada tem "risquinhos". Sem números.

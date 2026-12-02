@@ -143,7 +143,7 @@ export default {
     OV.hook('Como se constrói uma *barragem* no meio de um rio?', K.prog(t, 0, 0.15) * (1 - K.prog(t, C.rio1 + 0.35, 0.2)), 0.17);
     OV.label([5.0, 0.8, 0], 'O RIO LEVA', w(C.leva - 0.2, C.desvia - 0.2), '#e23b3b');
     OV.label([0, 0.6, 10], '2 KM NA ROCHA', w(C.canal1, C.esse - 0.2), '#7d5c4a', 64);
-    OV.label([0, -1.4, 0], 'LEITO SECO', w(C.leito - 0.15, C.so - 0.2), '#e2cf9a');
+    OV.label([2.0, 2.6, 0], 'LEITO SECO', w(C.leito - 0.15, C.so - 0.2), '#e2cf9a');
     OV.label([-2.4, 3.4, 0], 'FORÇA GIGANTE', w(C.empurrar, C.quem - 0.2), '#e23b3b', 64);
     OV.label([0.5, TOPD + 0.6, -3], '196 METROS', w(C.parede, C.comportas - 0.25), '#2fb36a');
     OV.label([0, TOPD + 0.4, 10], 'COMPORTAS', w(C.comportas, C.lago - 0.1), '#5f7f99', 64);
