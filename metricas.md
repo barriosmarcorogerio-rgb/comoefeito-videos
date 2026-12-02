@@ -2,20 +2,21 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
-## Tabela por vídeo (atualizada 27/11/2026 12h12 de Brasília)
+## Tabela por vídeo (atualizada 02/12/2026 12h10 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
-| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 8 / 0 / 0 | 120 / 0 | ~9 dias |
-| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 102 / 0 | ~8 dias |
-| 26/11 | Escada (Por que todo mundo tropeça no MESMO degrau?) — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 1 / 0 / 0 | **232 / 1** | ~24 h (IG ~16 h) |
-| 27/11 | Muro de arrimo (Por que esse muro TOMBA depois da chuva?) — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 0 / 0 / 0 | 0 / 0 | ~0 h |
+| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 10 / 0 / 0 | 120 / 0 | ~14 dias |
+| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~13 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 1 / 0 / 0 | **243 / 1** | ~6 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~5 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~4,6 dias |
 
-Canal YouTube: 0 inscritos, 27 views no total, 4 vídeos públicos.
+Canal YouTube: 0 inscritos, 48 views no total, 5 vídeos públicos.
 
-**Conclusões (27/11)**
-1. A escada é o melhor Reel até agora: 232 curtidas em ~16 h (quase o dobro da verga e da laje) e o 1º comentário. É o 1º vídeo com gráficos v3 + mascote novo + gancho escrito + termos explicados: sinal de que as mudanças funcionaram.
-2. O YouTube continua parado (1 view na escada em 24 h): o crescimento está todo no Instagram. Vale a tarefa de domingo estudar título/capa do Shorts.
-3. O texto do 1º comentário não veio pela API (`instagram_comentarios` vazio, mas `comments_count` = 1): pode ser comentário oculto/sem permissão de leitura. Sem pedidos registrados ainda.
+**Conclusões (02/12)**
+1. Nada foi publicado de 28/11 a 01/12: a sessão de operação ficou parada (as 15 tarefas chegaram juntas hoje às 12h08) e o vigia também não produziu. Fila vazia hoje; a produção é retomada agora (2 vídeos).
+2. Instagram segue sendo o canal que cresce: escada 243, ponte 100 (grande obra), muro só 58 — o muro, com gancho de "tombar", foi o mais fraco no IG mas o 2º no YouTube (17 views).
+3. Nenhum comentário com texto legível (API devolve lista vazia); sem pedidos ainda.
 
 ## Pedidos dos comentários
 (nenhum ainda — 0 comentários no YouTube até 26/11; Instagram sem leitura desde 25/11)
@@ -42,3 +43,4 @@ Canal YouTube: 0 inscritos, 27 views no total, 4 vídeos públicos.
 - 27/11/2026 — ponte: navio passava pela ponte e subia na areia (visto pelo dono). Corrigido: navio para na água antes da praia nos dois trechos. Re-render só dos quadros com navio.
 
 - 27/11 19h39 (B2): publicado 2026-11-27-ponte-rio-niteroi (versão b38a03c) — YouTube via Make (execução a2a0ab4c…, status 1) + Instagram direto (Reel DgQxXXpvpiW).
+- 02/12/2026 12h10 — **fila vazia, nada publicado** (tarefa B). As tarefas de 28/11 a 02/12 (4 produções, 8 publicações e a melhoria de domingo 29/11) não rodaram: sessão parada, entregues todas juntas hoje. Decisão: não recuperar as atrasadas; produzir agora os 2 vídeos de hoje (casa + grande obra) para 19h37 e amanhã 12h07. Melhoria semanal fica para domingo 06/12.
