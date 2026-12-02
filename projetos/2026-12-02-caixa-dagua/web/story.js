@@ -151,7 +151,7 @@ export default {
     let pose = 'idle'; for (const [tt, p] of PS) if (t >= tt) pose = p; guy.pose(pose, t);
     const outside = t >= C.esse - 0.25;   // no fim ele fica do lado de fora, olhando a água do ladrão
     if (outside) { guy.root.position.set(-2.45, 0.0, 1.0); guy.root.rotation.y = 0.55; } else if (t < C.se) { guy.root.position.set(-0.4, 0.06, 0.6); guy.root.rotation.y = -0.2; } else { guy.root.position.set(0.95, 0.06, 0.35); guy.root.rotation.y = -0.45; }
-    guy.root.visible = (t >= C.guarda - 0.32 && t < C.chao - 0.07) || (t >= C.sobe - 0.22 && t < C.peso + 0.33) || (t >= C.meio - 0.17 && t < C.solucao - 0.07) || t >= C.sai - 0.27;
+    guy.root.visible = (t >= C.guarda - 0.32 && t < C.chao - 0.07) || (t >= C.sobe - 0.22 && t < C.peso + 0.33) || (t >= C.meio - 0.17 && t < C.solucao - 0.12) || t >= C.sai - 0.27;
   },
   overlay(t, O, OV, K) {
     const w = (a, b) => (t >= a && t < b ? 1 : 0) * K.prog(t, a, 0.2);
@@ -163,7 +163,7 @@ export default {
     OV.label([0.1, 2.0, PZ], 'O PESO EMPURRA', w(C.peso, C.mil - 0.25), '#2fb36a', 64);
     OV.label([0, TOP + 1.25, TZ], '1.000 L = 1 TONELADA', w(C.mil, C.meio - 0.2), '#e23b3b', 60);
     OV.label([0, H - 0.35, 1.3], 'A LAJE ENVERGA', w(C.enverga - 0.3, C.solucao - 0.1), '#e23b3b', 64);
-    OV.label([WALLP[0], TOP - 0.55, 1.3], 'EM CIMA DA PAREDE', w(C.base, C.ai - 0.2), '#2fb36a', 60);
+    OV.label([WALLP[0], TOP + 1.45, TZ], 'EM CIMA DA PAREDE', w(C.base, C.ai - 0.2), '#2fb36a', 60);
     OV.label([st.x, st.y + 1.15, TZ], 'TRANSBORDA', w(C.transborda - 0.2, C.boia - 0.1), '#e23b3b');
     OV.label([st.x - RT - 0.5, st.y + 1.1, TZ + 0.15], 'MAIS GROSSO', w(C.ladrao + 2.05, C.sai - 0.3), '#2fb36a', 64);
     OV.label([-2.9, 1.7, TZ], 'SAI AQUI FORA', w(C.sai - 0.1, DUR - 1.6), '#2fb36a', 64);

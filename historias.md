@@ -11,6 +11,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **26/11/2026 (qui)** — Escada: gancho do degrau diferente, rampa que escorrega, espelho 16–18 cm, piso ~28 cm, regra do passo (2 espelhos + 1 piso ≈ 63 cm, fórmula de Blondel), corrimão, degraus iguais (46 s, gráficos v3 e mascote v3, `projetos/2026-11-26-escada`). Números reconferidos em 26/11: espelho 16–18 cm (NBR 9050:2020, item 6.8); Blondel 63–65 cm (fontes variam, falamos "cerca de 63"); piso 26–32 cm (falamos "uns 28").
 - **27/11/2026 (sex)** — Muro de arrimo em corte: muro fino tomba, empuxo, sapata, chuva (água pode até dobrar o empuxo — Atitus), brita + manta + cano furado (dreno), barbacãs (38 s, `projetos/2026-11-27-muro-de-arrimo`). Fontes reconferidas 27/11: Atitus (empuxo dobra), USP e-disciplinas (drenagem), Lar Pontual.
 - **27/11/2026 (sex)** — Ponte Rio–Niterói: ponte baixa (navio bate), meio sobe (60 m livres pedidos pela Marinha), aviões do Santos Dumont limitam (~72 m), vão de ~300 m sem apoio, aço: viga-caixão (35 s, `projetos/2026-11-27-ponte-rio-niteroi`). Números reconferidos 27/11: 13,29 km, ponto mais alto 72 m, vão central ~300 m em viga-caixão metálica (engenharia360, Olhar Digital, UAI); 60 m/72 m (Revista do Clube Naval).
+- **02/12/2026 (qua)** — Caixa d'água: gancho da caixa transbordando, água direto da rua falta, caixa no chão só pinga, no alto o peso empurra, 1.000 L = 1 tonelada, laje enverga, base em cima da parede, boia, boia trava, ladrão mais grosso (39 s, `projetos/2026-12-02-caixa-dagua`). Números reconferidos 02/12: 1.000 L ≈ 1 t (Brasilit, Olhar Digital), ladrão maior que a entrada (Brasilit: entrada 25 mm/¾", extravasor 32 mm/1").
 
 ## Próximos
 
@@ -18,11 +19,6 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 Corrente: rio gigante → represar → barragem de terra não aguenta → concreto em blocos → desviar o rio antes (canal de desvio) → água desce por tubos (condutos forçados) → turbinas → metade para cada país → frequências diferentes.
 - ✅ 196 m de altura máxima; ✅ 20 unidades de 700 MW = 14.000 MW; ✅ 10 unidades em 50 Hz (Paraguai) e 10 em 60 Hz (Brasil) — Itaipu Binacional; ✅ ~12,3–12,6 milhões de m³ de concreto (dizer "mais de 12 milhões"); ⚠️ comprimento total varia 7,2–7,9 km conforme inclui diques (dizer "quase 8 km com os diques").
 Fontes: https://www.itaipu.gov.br/sites/default/files/af_df/1702_022_atualizacao_revista_IB_2017_digital_b.pdf · https://www.tribunapr.com.br/noticias/itaipu-inaugura-em-2006-duas-ultimas-turbinas/amp/
-
-### 7. Caixa d'água (casa, seg)
-Corrente: água direto da rua falta → reservatório no alto (gravidade dá pressão) → 1.000 litros = 1 tonelada → apoiar em base plana e rígida sobre viga/parede, não no meio da laje → **boia** fecha quando enche → boia falha e transborda → **extravasor (ladrão)** maior que a entrada, saindo em lugar visível → **tampa** contra mosquito → **respiro**.
-- ✅ 1.000 L ≈ 1 tonelada de água sobre a base; base rígida, plana, nivelada, apoiando o fundo todo (Brasilit); ✅ ladrão com diâmetro maior que a entrada e saída visível; ⚠️ pressão por metro de coluna d'água (≈ 0,1 kgf/cm² por metro) — conferir antes de usar.
-Fontes: https://www.brasilit.com.br/sites/brasilit.com.br/files/downloads/1/Filipeta%20T%C3%A9cnica%20Caixa%20D%27%C3%81gua%20e%20Acess%C3%B3rios_0.pdf
 
 ### 8. Fundação da casa — sapata e baldrame (casa, qua)
 Corrente: parede direto na terra afunda/racha → vala com **lastro de concreto magro** → **sapata** alarga o apoio → paredes soltas → **viga baldrame** amarra tudo → água do chão sobe pela parede (capilaridade) → **impermeabilização** do baldrame → "É por isso que parede velha fica com mancha e bolha de tinta perto do chão".

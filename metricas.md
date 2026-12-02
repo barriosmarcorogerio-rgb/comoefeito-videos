@@ -44,3 +44,4 @@ Canal YouTube: 0 inscritos, 48 views no total, 5 vídeos públicos.
 
 - 27/11 19h39 (B2): publicado 2026-11-27-ponte-rio-niteroi (versão b38a03c) — YouTube via Make (execução a2a0ab4c…, status 1) + Instagram direto (Reel DgQxXXpvpiW).
 - 02/12/2026 12h10 — **fila vazia, nada publicado** (tarefa B). As tarefas de 28/11 a 02/12 (4 produções, 8 publicações e a melhoria de domingo 29/11) não rodaram: sessão parada, entregues todas juntas hoje. Decisão: não recuperar as atrasadas; produzir agora os 2 vídeos de hoje (casa + grande obra) para 19h37 e amanhã 12h07. Melhoria semanal fica para domingo 06/12.
+- 02/12/2026 — produção (vídeo 1 de 2): "Por que a caixa d'água fica lá no ALTO?" (39 s; YT 4,7 MB) na fila para 19h37. TTS: 1 pedido. 2 voltas de prévia (transbordo cobria a caixa, mascote cortado, câmeras) + 2 re-renders parciais (1 quadro com mascote cortado, etiqueta sobre a legenda).
