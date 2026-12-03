@@ -139,7 +139,13 @@
   "video_yt": "videos/2026-12-03-fundacao-yt.mp4",
   "thumb": "videos/2026-12-03-fundacao-thumb.jpg",
   "cover_ms": 23733,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-03T22:38Z",
+  "yt_ok": true,
+  "yt_execution": "44505b13683a4eb396c5a97155db77be",
+  "ig_ok": true,
+  "ig_id": "18395521822228874",
+  "ig_permalink": "https://www.instagram.com/reel/DggOGf6x-TG/"
  },
  {
   "data": "2026-12-03",
