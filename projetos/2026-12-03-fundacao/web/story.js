@@ -29,7 +29,7 @@ export default {
     // valas (escuras) onde entram as sapatas
     const valas = SX.map((x) => K.box(g, [0.8, G - 0.12, 0.02], K.mat('#4a3424', { roughness: 1 }), [x, 0.12 + (G - 0.12) / 2, 0.005], { cast: false }));
     // sapatas + arranques (pilarzinhos) — concreto
-    const saps = SX.map((x) => { const s = K.group(g, [x, 0, 0]); K.concreteBox(s, [0.72, 0.22, 0.6], [0, 0.25, 0]); K.concreteBox(s, [0.2, G - 0.36, 0.2], [0, 0.36 + (G - 0.36) / 2, 0]); return s; });
+    const saps = SX.map((x) => { const s = K.group(g, [x, 0, 0]); K.concreteBox(s, [0.72, 0.22, 0.6], [0, 0.25, 0]); K.concreteBox(s, [0.2, G - 0.36, 0.18], [0, 0.36 + (G - 0.36) / 2, 0]); return s; });
     // viga baldrame
     const bald = K.concreteBox(g, [WW + 0.2, BT - BB, 0.2], [0, (BB + BT) / 2, 0]); const baldM = bald.material;
     // parede: tijolos + reboco pintado na frente (onde aparece a mancha)
@@ -97,7 +97,7 @@ export default {
     const PS = [[0, 'scared'], [C.mancha1 - 0.6, 'shrug'], [C.parede2, 'point'], [C.mole - 0.3, 'scared'], [C.solucao, 'point'], [C.larga, 'thumb'], [C.so, 'think'], [C.racha - 0.3, 'scared'],
       [C.liga, 'point'], [C.baldrame, 'thumb'], [C.ai, 'think'], [C.estufa - 0.2, 'shrug'], [C.entao, 'point'], [C.capa, 'thumb'], [C.seca, 'up']];
     let pose = 'idle'; for (const [tt, p] of PS) if (t >= tt) pose = p; guy.pose(pose, t);
-    guy.root.visible = (t >= C.parede2 - 0.17 && t < C.solucao - 0.17) || (t >= C.so - 0.17 && t < C.liga - 0.17) || t >= C.seca - 0.47;
+    guy.root.visible = (t >= C.parede2 - 0.17 && t < C.solucao - 0.2) || (t >= C.so - 0.17 && t < C.liga - 0.2) || t >= C.seca - 0.47;
   },
   overlay(t, O, OV, K) {
     const w = (a, b) => (t >= a && t < b ? 1 : 0) * K.prog(t, a, 0.2);

@@ -13,13 +13,10 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **27/11/2026 (sex)** — Ponte Rio–Niterói: ponte baixa (navio bate), meio sobe (60 m livres pedidos pela Marinha), aviões do Santos Dumont limitam (~72 m), vão de ~300 m sem apoio, aço: viga-caixão (35 s, `projetos/2026-11-27-ponte-rio-niteroi`). Números reconferidos 27/11: 13,29 km, ponto mais alto 72 m, vão central ~300 m em viga-caixão metálica (engenharia360, Olhar Digital, UAI); 60 m/72 m (Revista do Clube Naval).
 - **02/12/2026 (qua)** — Caixa d'água: gancho da caixa transbordando, água direto da rua falta, caixa no chão só pinga, no alto o peso empurra, 1.000 L = 1 tonelada, laje enverga, base em cima da parede, boia, boia trava, ladrão mais grosso (39 s, `projetos/2026-12-02-caixa-dagua`). Números reconferidos 02/12: 1.000 L ≈ 1 t (Brasilit, Olhar Digital), ladrão maior que a entrada (Brasilit: entrada 25 mm/¾", extravasor 32 mm/1").
 - **02/12/2026 (qua)** — Itaipu: concreto jogado no rio é levado, canal de desvio de 2 km na rocha, ensecadeiras e leito seco, barragem em blocos, empurrão da água × peso (196 m), comportas e lago, condutos forçados, 20 turbinas, metade 50 Hz (Paraguai) e metade 60 Hz (Brasil) (50 s, `projetos/2026-12-02-itaipu`). Números reconferidos 02/12: 196 m, 20 × 700 MW, 10 em 50 Hz + 10 em 60 Hz (Itaipu Binacional); canal de desvio 2 km × 150 m × 90 m, aberto em out/1978 (Rádio Cultura Foz, UAI, ABC Color).
+- **03/12/2026 (qui)** — Fundação: parede direto na terra afunda e racha, sapata (pé largo de concreto) espalha o peso, recalque diferente racha, viga baldrame amarra as sapatas, umidade sobe por capilaridade e estufa a tinta, impermeabilizante no baldrame, parede seca (47 s, `projetos/2026-12-03-fundacao`). Sem números. Fontes: Sienge (impermeabilização de baldrame), Estado de Minas.
+- **03/12/2026 (qui)** — Telhado colonial: telhado reto empoça e pinga, inclinar uns 30%, tesoura, caibros e ripas, telhas como escamas, cumeeira, beiral joga a chuva longe da parede (40 s, `projetos/2026-12-03-telhado`). Número reconferido 03/12: colonial cerâmica ~30% mínimo (USP e-disciplinas, Coberturas; ORSE/SE cita 25% — falamos "uns 30%").
 
 ## Próximos
-
-### 8. Fundação da casa — sapata e baldrame (casa, qua)
-Corrente: parede direto na terra afunda/racha → vala com **lastro de concreto magro** → **sapata** alarga o apoio → paredes soltas → **viga baldrame** amarra tudo → água do chão sobe pela parede (capilaridade) → **impermeabilização** do baldrame → "É por isso que parede velha fica com mancha e bolha de tinta perto do chão".
-- ✅ Baldrame liga as sapatas e distribui cargas; ✅ umidade sobe por capilaridade pelos poros de concreto/tijolo; ✅ impermeabilizar faces laterais e superior do baldrame (NBR 9575 citada); ⚠️ espessura do concreto magro (5 cm) NÃO confirmada — não citar número.
-Fontes: https://sienge.com.br/blog/impermeabilizacao-correta-de-vigas-beldrames/ · https://www.em.com.br/emfoco/?p=260168
 
 ### 9. Túnel imerso Santos–Guarujá (grande obra, sex) — obra em andamento
 Corrente: balsa demora → ponte teria que ser altíssima por causa dos navios do porto → túnel cavado na rocha seria fundo e longo → **túnel imerso**: fabricar pedaços em doca seca → eles boiam → rebocar → cavar uma vala no fundo (dragagem) → afundar um por um → juntar → cobrir.
@@ -30,11 +27,6 @@ Fontes: https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso
 Corrente: terreno de areia perto do mar → prédio de 290 m pesa demais → estacas profundas (o atrito do solo segura, não a rocha) → vento lá em cima → núcleo de concreto rígido → elevador rápido.
 - ✅ 290 m, 84 pavimentos (70 habitáveis); ✅ edifício mais alto do Brasil; ⚠️ estacas a 34 m "sem chegar na rocha" (uma reportagem NSC) — reconfirmar com a construtora/CTBUH antes.
 Fontes: https://engenharia360.com/one-tower-predio-mais-alto-do-brasil/ · https://www.nsctotal.com.br/?p=6670744
-
-### 11. Telhado de telha colonial (casa)
-Corrente: telhado reto empoça → inclinar → telha escorrega/vento levanta → ripas e caibros (a "grade") → tesoura (triângulo) segura o peso sem empurrar a parede → beiral joga a água longe da parede → cumeeira fecha o topo.
-- ✅ Telha colonial pede inclinação mínima de cerca de 30% (USP e-disciplinas, Coberturas; algumas fontes citam 25% mínimo/30% recomendado — dizer "uns 30%").
-Fontes: https://edisciplinas.usp.br/pluginfile.php/3383982/mod_resource/content/0/2017%20Coberturas%20-%20Resumo.pdf
 
 ### 12. Pingadeira da janela (casa)
 Corrente: chuva escorre pela parede embaixo da janela → mancha preta/bolor em "bigode" → peitoril reto não resolve → peitoril que sai para fora da parede → sulco embaixo (a PINGADEIRA) faz a gota cair longe → parede limpa. Sem números (só física visível).
