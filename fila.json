@@ -121,7 +121,13 @@
   "video_yt": "videos/2026-12-02-itaipu-yt.mp4",
   "thumb": "videos/2026-12-02-itaipu-thumb.jpg",
   "cover_ms": 24067,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-03T15:10Z",
+  "yt_ok": true,
+  "yt_execution": "157fb63524d14a98bee6355008aceabf",
+  "ig_ok": true,
+  "ig_id": "17969738510999132",
+  "ig_permalink": "https://www.instagram.com/reel/DgfaxXmhECU/"
  },
  {
   "data": "2026-12-03",

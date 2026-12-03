@@ -2,21 +2,23 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
-## Tabela por vídeo (atualizada 02/12/2026 12h10 de Brasília)
+## Tabela por vídeo (atualizada 03/12/2026 12h12 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
-| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 10 / 0 / 0 | 120 / 0 | ~14 dias |
-| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~13 dias |
-| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 1 / 0 / 0 | **243 / 1** | ~6 dias |
-| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~5 dias |
-| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~4,6 dias |
+| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 11 / 0 / 0 | 120 / 0 | ~15 dias |
+| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~14 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~7 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~6 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~5,7 dias |
+| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 3 / 0 / 0 | 60 / 0 | ~16 h |
+| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 48 views no total, 5 vídeos públicos.
+Canal YouTube: 0 inscritos, 49 views no total, 6 vídeos públicos (antes do Itaipu).
 
-**Conclusões (02/12)**
-1. Nada foi publicado de 28/11 a 01/12: a sessão de operação ficou parada (as 15 tarefas chegaram juntas hoje às 12h08) e o vigia também não produziu. Fila vazia hoje; a produção é retomada agora (2 vídeos).
-2. Instagram segue sendo o canal que cresce: escada 243, ponte 100 (grande obra), muro só 58 — o muro, com gancho de "tombar", foi o mais fraco no IG mas o 2º no YouTube (17 views).
-3. Nenhum comentário com texto legível (API devolve lista vazia); sem pedidos ainda.
+**Conclusões (03/12)**
+1. Instagram continua sendo onde o canal cresce: a caixa d'água fez 60 likes em 16 h, no ritmo do muro (58) e abaixo da escada (243). O YouTube segue parado (3 views em 16 h, 0 inscritos).
+2. Os vídeos de casa com problema do dia a dia ("tropeça no degrau", "caixa no alto") puxam mais que obra técnica; a fila de hoje e amanhã (fundação, telhado) segue essa linha. Itaipu é o teste de grande obra brasileira famosa contra a ponte (100).
+3. Nenhum comentário novo com texto (YouTube 0; Instagram sem textos na API) — sem pedidos ainda. Manter o CTA "Qual eu construo agora?".
 
 ## Pedidos dos comentários
 (nenhum ainda — 0 comentários no YouTube até 26/11; Instagram sem leitura desde 25/11)
@@ -49,3 +51,4 @@ Canal YouTube: 0 inscritos, 48 views no total, 5 vídeos públicos.
 - 02/12/2026 19h39 (B2) — **publicado** "Por que a caixa d'água fica lá no ALTO? #shorts": YouTube via Make (execução a7cc10a4…, status 1), Instagram https://www.instagram.com/reel/DgdpVZ7Rckd/. Na fila: Itaipu para amanhã 12h07.
 - 03/12/2026 — produção (vídeo 1 de 2): "Por que a parede afunda e racha?" (fundação: sapata, baldrame, impermeabilizante; 47 s; YT 4,7 MB). TTS: 1 pedido. Correções: baldrame não ficava preto (material clonado pelo destaque), setas verdes grandes demais, mascote cortado em 2 quadros de corte de câmera (janela de visibilidade encurtada), pilarzinho piscando na frente do baldrame preto (profundidade 0,18) — re-render parcial do final.
 - 03/12/2026 — produção (vídeo 2 de 2): "Por que o telhado não vaza na chuva?" (telhado colonial; 40 s; YT 4,5 MB). TTS: 1 pedido. 1 correção de câmera (close do "pinga" cortava o mascote). Número reconferido: colonial ~30% (USP). Fila: Itaipu (03/12 12h07), fundação (03/12 19h37), telhado (04/12 12h07).
+- 03/12/2026 12h12 (B) — **publicado** "Como se constrói uma barragem no meio de um rio? #shorts" (Itaipu): YouTube via Make (execução 157fb635…, status 1), Instagram https://www.instagram.com/reel/DgfaxXmhECU/. Antes de publicar, a execução de 14:48 UTC no cenário foi conferida: não era deste canal (Itaipu não estava no YouTube nem no Instagram). Próximos: fundação 19h37, telhado amanhã 12h07.
