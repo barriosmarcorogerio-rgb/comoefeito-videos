@@ -157,7 +157,13 @@
   "video_yt": "videos/2026-12-03-telhado-yt.mp4",
   "thumb": "videos/2026-12-03-telhado-thumb.jpg",
   "cover_ms": 38333,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-04T15:09Z",
+  "yt_ok": true,
+  "yt_exec": "c2d973c208ca465495463a739428e633",
+  "ig_ok": true,
+  "ig_id": "18123306731091834",
+  "ig_permalink": "https://www.instagram.com/reel/Dgh_c3UB_ZZ/"
  },
  {
   "data": "2026-12-04",

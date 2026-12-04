@@ -2,23 +2,25 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
-## Tabela por vídeo (atualizada 03/12/2026 12h12 de Brasília)
+## Tabela por vídeo (atualizada 04/12/2026 12h10 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
-| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 11 / 0 / 0 | 120 / 0 | ~15 dias |
-| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~14 dias |
-| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~7 dias |
-| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~6 dias |
-| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~5,7 dias |
-| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 3 / 0 / 0 | 60 / 0 | ~16 h |
-| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | (publicado agora) | (publicado agora) | 0 h |
+| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 11 / 0 / 0 | 119 / 0 | ~16 dias |
+| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~15 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~8 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~7 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~6,7 dias |
+| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~40 h |
+| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 6 / 0 / 0 | 35 / 0 | ~24 h |
+| 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 4 / 0 / 0 | 6 / 0 | ~16 h |
+| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 49 views no total, 6 vídeos públicos (antes do Itaipu).
+Canal YouTube: 0 inscritos, 63 views no total, 9 vídeos (com o telhado).
 
-**Conclusões (03/12)**
-1. Instagram continua sendo onde o canal cresce: a caixa d'água fez 60 likes em 16 h, no ritmo do muro (58) e abaixo da escada (243). O YouTube segue parado (3 views em 16 h, 0 inscritos).
-2. Os vídeos de casa com problema do dia a dia ("tropeça no degrau", "caixa no alto") puxam mais que obra técnica; a fila de hoje e amanhã (fundação, telhado) segue essa linha. Itaipu é o teste de grande obra brasileira famosa contra a ponte (100).
-3. Nenhum comentário novo com texto (YouTube 0; Instagram sem textos na API) — sem pedidos ainda. Manter o CTA "Qual eu construo agora?".
+**Conclusões (04/12)**
+1. Instagram segue sendo onde o canal anda, mas os 2 últimos caíram: Itaipu 35 likes em 24 h e fundação só 6 em 16 h (a caixa d'água tinha 60 em 16 h). A fundação saiu às 19h37 — o horário da noite pode render menos que o do meio-dia; observar pingadeira (19h37 hoje) contra telhado (12h07) antes de mudar.
+2. Grande obra famosa (Itaipu 35, ponte 100) não supera casa com problema do dia a dia (escada 243, verga 119); o título da fundação ("afunda e racha") foi mais técnico e foi o pior — preferir pergunta de cena cotidiana visível ("BIGODE preto na parede").
+3. Zero comentários com texto em YouTube e Instagram; YouTube parado (0 inscritos, 4–8 views por vídeo). Manter o CTA "Qual eu construo agora?".
 
 ## Pedidos dos comentários
 (nenhum ainda — 0 comentários no YouTube até 26/11; Instagram sem leitura desde 25/11)
@@ -55,3 +57,4 @@ Canal YouTube: 0 inscritos, 49 views no total, 6 vídeos públicos (antes do Ita
 - 03/12/2026 19h38 (B2) — **publicado** "Por que a parede afunda e racha? #shorts" (fundação): YouTube via Make (execução 44505b13…, status 1), Instagram https://www.instagram.com/reel/DggOGf6x-TG/. Execução de 21:51 UTC no cenário era do Juro (horário de sempre). Na fila: telhado para amanhã 12h07.
 - 04/12/2026 — produção (vídeo 1 de 2): "Por que essa parede fica com um BIGODE preto?" (pingadeira; 39 s; YT 4,7 MB). TTS: 1 pedido. Correções na prévia: mancha parecia sombra de árvore (refeita como escorridos), gotas de chuva enormes perto da câmera, mascote cortado, fresta verde embaixo da janela. Render completo sem aviso.
 - 04/12/2026 — produção (vídeo 2 de 2): "Como se constrói um túnel no fundo do mar?" (túnel imerso Santos–Guarujá; 49 s; YT 4,5 MB). TTS: 1 pedido. Cenário próprio em corte (canal, vala, doca seca). Correções na prévia: câmeras dentro dos blocos de terra (quadros todos marrons), areia enchendo a vala, água turva, água da doca aparecendo dentro do módulo oco, mascote cortado no fim. Capa: quadro do fim deslocado para baixo (o letreiro cobria a cabeça). Render completo sem aviso. Fila: telhado (hoje 12h07), pingadeira (19h37), túnel (amanhã 12h07). Próximos no backlog: 5 — repor até 20 no domingo.
+- 04/12/2026 12h10 (B) — **publicado** "Por que o telhado não vaza na chuva? #shorts": YouTube via Make (execução c2d973c2…, status 1), Instagram https://www.instagram.com/reel/Dgh_c3UB_ZZ/. A execução de 14:47 UTC no cenário era de outro canal (mesmo horário de ontem; telhado não estava no Instagram nem no YouTube). Métricas: 1 chamada ao webhook. Na fila: pingadeira 19h37, túnel amanhã 12h07.
