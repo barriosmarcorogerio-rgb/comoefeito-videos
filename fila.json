@@ -175,7 +175,13 @@
   "video_yt": "videos/2026-12-04-pingadeira-yt.mp4",
   "thumb": "videos/2026-12-04-pingadeira-thumb.jpg",
   "cover_ms": 12000,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-04T22:39Z",
+  "yt_ok": true,
+  "yt_exec": "ee7089b0305e4922aa22100b62b1853e",
+  "ig_ok": true,
+  "ig_id": "17915172945584959",
+  "ig_permalink": "https://www.instagram.com/reel/DgizAjmBAEj/"
  },
  {
   "data": "2026-12-04",
