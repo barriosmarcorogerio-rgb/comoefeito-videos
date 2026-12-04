@@ -17,13 +17,9 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **03/12/2026 (qui)** — Telhado colonial: telhado reto empoça e pinga, inclinar uns 30%, tesoura, caibros e ripas, telhas como escamas, cumeeira, beiral joga a chuva longe da parede (40 s, `projetos/2026-12-03-telhado`). Número reconferido 03/12: colonial cerâmica ~30% mínimo (USP e-disciplinas, Coberturas; ORSE/SE cita 25% — falamos "uns 30%").
 
 - **04/12/2026 (sex)** — Pingadeira da janela: chuva escorre e faz "bigode" preto de sujeira/mofo, peitoril inclinado saindo da parede, gota teimosa gruda por baixo e volta, sulco (PINGADEIRA) corta a gota e ela cai longe (39 s, `projetos/2026-12-04-pingadeira`). Sem números (só física visível).
+- **04/12/2026 (sex)** — Túnel imerso Santos–Guarujá: navios gigantes, ponte teria que ser altíssima, 6 pedaços de concreto feitos em doca seca, pontas fechadas e doca cheia, concreto oco boia, rebocadores levam ao canal, vala no fundo, tanques de água afundam até 21 m, junta esvaziada por bomba, o mar empurra e sela a borracha (49 s, `projetos/2026-12-04-tunel-imerso`). Números reconferidos 04/12: 6 módulos de ~145 m (Gazeta do Povo), 21 m de profundidade (gov.br, Canal Rural). Fontes: https://www.gov.br/portos-e-aeroportos/pt-br/tunel-santos-guaruja · https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso-santos-guaruja/ · https://www.canalrural.com.br/economia/logistica/veja-como-sera-a-construcao-do-primeiro-tunel-imerso-do-brasil/ · https://www.band.com.br/ciencia-e-tecnologia/por-que-o-tunel-entre-santos-e-guaruja-vai-afundar-no-canal-em-vez-de-ser-escavado
 
 ## Próximos
-
-### 9. Túnel imerso Santos–Guarujá (grande obra, sex) — obra em andamento
-Corrente: balsa demora → ponte teria que ser altíssima por causa dos navios do porto → túnel cavado na rocha seria fundo e longo → **túnel imerso**: fabricar pedaços em doca seca → eles boiam → rebocar → cavar uma vala no fundo (dragagem) → afundar um por um → juntar → cobrir.
-- ✅ ~1,5 km de ligação, ~870 m submersos; ✅ módulos pré-moldados de concreto de ~145 m (fonte jornalística — dizer "do tamanho de um prédio deitado de 145 metros" só se reconfirmado); ✅ topo da estrutura a 21 m de profundidade, navios passam sem restrição; ✅ R$ 6,8 bilhões; ⚠️ entrega 2030 ou 2031 (dizer "previsto para o começo dos anos 2030").
-Fontes: https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso-santos-guaruja/ · https://www.canalrural.com.br/economia/logistica/veja-como-sera-a-construcao-do-primeiro-tunel-imerso-do-brasil/ · https://www.gazetasp.com.br/brasil/entenda-como-sera-1-tunel-submerso-brasil-litoral-sp/
 
 ### 10. One Tower, Balneário Camboriú (grande obra)
 Corrente: terreno de areia perto do mar → prédio de 290 m pesa demais → estacas profundas (o atrito do solo segura, não a rocha) → vento lá em cima → núcleo de concreto rígido → elevador rápido.

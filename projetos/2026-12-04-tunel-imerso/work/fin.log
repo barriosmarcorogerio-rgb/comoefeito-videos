@@ -1,0 +1,6 @@
+captions ok 1473
+format|duration=48.430000|size=17875105
+--- QA (vazio = sem trechos pretos/congelados)
+    I:         -14.7 LUFS
+-rw-r--r-- 1 root root  4505964 Dec  4 07:57 out/2026-12-04-tunel-imerso-yt.mp4
+-rw-r--r-- 1 root root 17875105 Dec  4 07:56 out/2026-12-04-tunel-imerso.mp4
