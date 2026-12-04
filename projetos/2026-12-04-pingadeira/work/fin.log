@@ -1,0 +1,6 @@
+captions ok 1180
+format|duration=38.683000|size=20702638
+--- QA (vazio = sem trechos pretos/congelados)
+    I:         -14.6 LUFS
+-rw-r--r-- 1 root root  4679664 Dec  4 07:23 out/2026-12-04-pingadeira-yt.mp4
+-rw-r--r-- 1 root root 20702638 Dec  4 07:22 out/2026-12-04-pingadeira.mp4

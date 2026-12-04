@@ -16,6 +16,8 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **03/12/2026 (qui)** — Fundação: parede direto na terra afunda e racha, sapata (pé largo de concreto) espalha o peso, recalque diferente racha, viga baldrame amarra as sapatas, umidade sobe por capilaridade e estufa a tinta, impermeabilizante no baldrame, parede seca (47 s, `projetos/2026-12-03-fundacao`). Sem números. Fontes: Sienge (impermeabilização de baldrame), Estado de Minas.
 - **03/12/2026 (qui)** — Telhado colonial: telhado reto empoça e pinga, inclinar uns 30%, tesoura, caibros e ripas, telhas como escamas, cumeeira, beiral joga a chuva longe da parede (40 s, `projetos/2026-12-03-telhado`). Número reconferido 03/12: colonial cerâmica ~30% mínimo (USP e-disciplinas, Coberturas; ORSE/SE cita 25% — falamos "uns 30%").
 
+- **04/12/2026 (sex)** — Pingadeira da janela: chuva escorre e faz "bigode" preto de sujeira/mofo, peitoril inclinado saindo da parede, gota teimosa gruda por baixo e volta, sulco (PINGADEIRA) corta a gota e ela cai longe (39 s, `projetos/2026-12-04-pingadeira`). Sem números (só física visível).
+
 ## Próximos
 
 ### 9. Túnel imerso Santos–Guarujá (grande obra, sex) — obra em andamento
@@ -27,9 +29,6 @@ Fontes: https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso
 Corrente: terreno de areia perto do mar → prédio de 290 m pesa demais → estacas profundas (o atrito do solo segura, não a rocha) → vento lá em cima → núcleo de concreto rígido → elevador rápido.
 - ✅ 290 m, 84 pavimentos (70 habitáveis); ✅ edifício mais alto do Brasil; ⚠️ estacas a 34 m "sem chegar na rocha" (uma reportagem NSC) — reconfirmar com a construtora/CTBUH antes.
 Fontes: https://engenharia360.com/one-tower-predio-mais-alto-do-brasil/ · https://www.nsctotal.com.br/?p=6670744
-
-### 12. Pingadeira da janela (casa)
-Corrente: chuva escorre pela parede embaixo da janela → mancha preta/bolor em "bigode" → peitoril reto não resolve → peitoril que sai para fora da parede → sulco embaixo (a PINGADEIRA) faz a gota cair longe → parede limpa. Sem números (só física visível).
 
 ### 13. Chapisco e reboco (casa)
 Corrente: reboco direto no tijolo liso descola → CHAPISCO (argamassa jogada com força, áspera) dá "garra" → emboço/reboco por cima → tempo de cura entre camadas → pintura. ⚠️ espessuras da NBR 13749 não conferidas — não citar número.
