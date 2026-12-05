@@ -2,28 +2,30 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
-## Tabela por vídeo (atualizada 04/12/2026 12h10 de Brasília)
+## Tabela por vídeo (atualizada 05/12/2026 12h12 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
-| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 11 / 0 / 0 | 119 / 0 | ~16 dias |
-| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~15 dias |
-| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~8 dias |
-| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~7 dias |
-| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~6,7 dias |
-| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~40 h |
-| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 6 / 0 / 0 | 35 / 0 | ~24 h |
-| 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 4 / 0 / 0 | 6 / 0 | ~16 h |
-| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | (publicado agora) | (publicado agora) | 0 h |
+| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~17 dias |
+| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~16 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~9 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~8 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~7,7 dias |
+| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~2,7 dias |
+| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 13 / 0 / 0 | 35 / 0 | ~48 h |
+| 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 9 / 0 / 0 | 7 / 0 | ~40 h |
+| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 14 / 0 / 0 | 45 / 0 | ~24 h |
+| 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~16,5 h |
+| 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 63 views no total, 9 vídeos (com o telhado).
+Canal YouTube: 0 inscritos, 75 views no total, 11 vídeos (com o túnel e o teste de 17/11).
 
-**Conclusões (04/12)**
-1. Instagram segue sendo onde o canal anda, mas os 2 últimos caíram: Itaipu 35 likes em 24 h e fundação só 6 em 16 h (a caixa d'água tinha 60 em 16 h). A fundação saiu às 19h37 — o horário da noite pode render menos que o do meio-dia; observar pingadeira (19h37 hoje) contra telhado (12h07) antes de mudar.
-2. Grande obra famosa (Itaipu 35, ponte 100) não supera casa com problema do dia a dia (escada 243, verga 119); o título da fundação ("afunda e racha") foi mais técnico e foi o pior — preferir pergunta de cena cotidiana visível ("BIGODE preto na parede").
-3. Zero comentários com texto em YouTube e Instagram; YouTube parado (0 inscritos, 4–8 views por vídeo). Manter o CTA "Qual eu construo agora?".
+**Conclusões (05/12)**
+1. O horário da noite NÃO é o problema: a pingadeira (19h37) fez 42 likes em 16 h, contra 6–7 da fundação no mesmo horário. A diferença está no título/tema — "BIGODE preto" (cena visível de casa) recuperou o Instagram; manter 12h07 e 19h37.
+2. Casa com pergunta de cena cotidiana segue na frente (escada 243, verga 119, telhado 45, pingadeira 42) e grande obra famosa fica no meio (ponte 100, Itaipu 35). Para o domingo: repor o backlog com maioria de casa e títulos com uma palavra de cena em CAIXA ALTA (RISQUINHOS, DESCOLA, BIGODE).
+3. Zero comentários com texto nos dois lados há 9 dias e YouTube travado (0 inscritos, 75 views no total, telhado 14 o melhor recente). O Instagram é o canal que cresce; o CTA "Qual eu construo agora?" não gerou pedido nenhum — vale testar na tarefa C uma pergunta de resposta fácil (ex.: "Já viu isso na sua casa? 👇").
 
 ## Pedidos dos comentários
-(nenhum ainda — 0 comentários no YouTube até 26/11; Instagram sem leitura desde 25/11)
+(nenhum — 05/12: 0 comentários com texto no YouTube e no Instagram)
 
 ## Registro
 - 17/11/2026 — **teste privado** "Por que a parede racha em cima da janela? (teste)" (12 s, verga) publicado como PRIVADO no YouTube (id 4U6ik76eFoA, categoria 27 Educação, capa aplicada; Make execução fbc657f5…, 4 operações, sem erro). Instagram não testado (sem post privado). Confirmado pelo webhook que caiu no canal @aprendacomoefeitobr. Primeiro vídeo real: produção qua 18/11 6h53, publicação 12h07.
@@ -61,3 +63,4 @@ Canal YouTube: 0 inscritos, 63 views no total, 9 vídeos (com o telhado).
 - 04/12/2026 19h39 (B2) — **publicado** "Por que essa parede fica com um BIGODE preto? #shorts" (pingadeira): YouTube via Make (execução ee7089b0…, status 1), Instagram https://www.instagram.com/reel/DgizAjmBAEj/. Execuções de 21:51 (erro) e 21:58 UTC no cenário eram de outro canal (sem pingadeira/canal aprenda no log). Na fila: túnel imerso para amanhã 12h07.
 - 05/12/2026 — produção (vídeo 1 de 2): "Por que a calçada tem esses RISQUINHOS?" (junta de dilatação; 39 s; YT 4,5 MB). TTS: 1 pedido. Correções na prévia: mascote cortado no plano final (câmera mirando o mascote), juntas pouco visíveis no gancho (câmera mais alta), palavra "esses" do gancho confundia a deixa do final, serra flutuando. Render completo: 1 aviso falso (f292, mascote fora do plano). Sem números.
 - 05/12/2026 — produção (vídeo 2 de 2): "Por que o reboco DESCOLA da parede?" (chapisco e reboco; 39 s; YT 4,3 MB). TTS: 1 pedido. Correções na prévia: mascote cortado nos planos abertos (câmeras recuadas), destaque deixava o chapisco amarelado (removido), gancho sem nada caindo no quadro 0. No render completo: 1 quadro (f1071) com o mascote colado na câmera no corte final — mascote some junto com o corte, 5 quadros refeitos. Sem números. Fila: túnel (hoje 12h07), junta (19h37), chapisco (amanhã 12h07). **Backlog com só 3 histórias (One Tower, Cristo, Ponte estaiada) — a Tarefa C de domingo precisa repor até 20, com várias de casa.**
+- 05/12/2026 12h10 (B) — **publicado** "Como se constrói um túnel no fundo do mar? #shorts" (túnel imerso): YouTube via Make (execução 2dc0e20a…, status 1), Instagram https://www.instagram.com/reel/DgkkQFGOo-X/. Antes: logs do Make sem execução nova desde 22:38 UTC de ontem e túnel ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: junta 19h37, chapisco amanhã 12h07.

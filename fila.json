@@ -193,7 +193,13 @@
   "video_yt": "videos/2026-12-04-tunel-imerso-yt.mp4",
   "thumb": "videos/2026-12-04-tunel-imerso-thumb.jpg",
   "cover_ms": 46833,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-05T15:09:35Z",
+  "yt_ok": true,
+  "yt_exec": "2dc0e20aa8c14482bb2b09711bb9fac5",
+  "ig_ok": true,
+  "ig_id": "18205158415380004",
+  "ig_permalink": "https://www.instagram.com/reel/DgkkQFGOo-X/"
  },
  {
   "data": "2026-12-05",
