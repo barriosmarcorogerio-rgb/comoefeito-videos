@@ -211,7 +211,13 @@
   "video_yt": "videos/2026-12-05-junta-dilatacao-yt.mp4",
   "thumb": "videos/2026-12-05-junta-dilatacao-thumb.jpg",
   "cover_ms": 3500,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-05T22:38:47Z",
+  "yt_ok": true,
+  "yt_exec": "784bf07056a0474bbff13b24564c1ac1",
+  "ig_ok": true,
+  "ig_id": "18127110862724730",
+  "ig_permalink": "https://www.instagram.com/reel/DglXskCtgzo/"
  },
  {
   "data": "2026-12-05",
