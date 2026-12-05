@@ -115,7 +115,7 @@ export default {
     // mascote (só nos planos gerais e no "pensa")
     const PS = [[0, 'idle'], [C.passa, 'point'], [C.fica, 'thumb'], [C.cai - 0.2, 'scared'], [C.solucao - 0.2, 'think'], [C.reboco + 0.4, 'point'], [C.agora - 0.2, 'up']];
     let pose = 'idle'; for (const [tt, p] of PS) if (t >= tt) pose = p; guy.pose(pose, t);
-    guy.root.visible = (t >= C.voce - 0.17 && t < C.so - 0.17) || (t >= C.cai - 0.17 && t < C.jogar - 0.17) || (t >= C.reboco + 0.43 && t < C.ela - 0.17) || (t >= C.agora - 0.17 && t < C.agarrada - 0.47);
+    guy.root.visible = (t >= C.voce - 0.17 && t < C.so - 0.17) || (t >= C.cai - 0.17 && t < C.jogar - 0.17) || (t >= C.reboco + 0.43 && t < C.ela - 0.17) || (t >= C.agora - 0.17 && t < C.agarrada - 0.5);
   },
   overlay(t, O, OV, K) {
     const w = (a, b) => (t >= a && t < b ? 1 : 0) * K.prog(t, a, 0.2);
