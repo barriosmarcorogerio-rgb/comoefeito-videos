@@ -18,6 +18,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 
 - **04/12/2026 (sex)** — Pingadeira da janela: chuva escorre e faz "bigode" preto de sujeira/mofo, peitoril inclinado saindo da parede, gota teimosa gruda por baixo e volta, sulco (PINGADEIRA) corta a gota e ela cai longe (39 s, `projetos/2026-12-04-pingadeira`). Sem números (só física visível).
 - **04/12/2026 (sex)** — Túnel imerso Santos–Guarujá: navios gigantes, ponte teria que ser altíssima, 6 pedaços de concreto feitos em doca seca, pontas fechadas e doca cheia, concreto oco boia, rebocadores levam ao canal, vala no fundo, tanques de água afundam até 21 m, junta esvaziada por bomba, o mar empurra e sela a borracha (49 s, `projetos/2026-12-04-tunel-imerso`). Números reconferidos 04/12: 6 módulos de ~145 m (Gazeta do Povo), 21 m de profundidade (gov.br, Canal Rural). Fontes: https://www.gov.br/portos-e-aeroportos/pt-br/tunel-santos-guaruja · https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso-santos-guaruja/ · https://www.canalrural.com.br/economia/logistica/veja-como-sera-a-construcao-do-primeiro-tunel-imerso-do-brasil/ · https://www.band.com.br/ciencia-e-tecnologia/por-que-o-tunel-entre-santos-e-guaruja-vai-afundar-no-canal-em-vez-de-ser-escavado
+- **05/12/2026 (sáb)** — Junta de dilatação: calçada "risquinhos", placa inteira, sol esquenta e o concreto cresce, à noite encolhe, racha onde quiser, cortar em quadros, fresta com material borrachudo que aperta e solta, nenhum quadro racha (39 s, `projetos/2026-12-05-junta-dilatacao`). Sem números (só física visível).
 
 ## Próximos
 
@@ -38,6 +39,3 @@ Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-fr
 Corrente: rio Pinheiros sem lugar para pilares no meio → pendurar a pista em cabos (estais) → um mastro só, em X, segura duas pistas curvas → cabos dos dois lados se equilibram → 144 estais amarelos.
 - ✅ Mastro de 138 m em X, 144 estais, duas pistas em curva no mesmo mastro, inaugurada em maio/2008 (Prefeitura de SP, Confea, Wikipedia).
 Fontes: https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744 · https://confea.org.br/sites/default/files/antigos/InovacaoTecnologicaDesenvolvimentoNacional.pdf
-
-### 16. Junta de dilatação no piso/calçada (casa)
-Corrente: calçada inteira de concreto → sol esquenta, concreto cresce → racha sozinha → cortar em quadros → JUNTA (fresta com borracha/mastique) deixa crescer sem rachar → é por isso que a calçada tem "risquinhos". Sem números.
