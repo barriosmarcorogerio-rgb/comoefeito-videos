@@ -247,7 +247,13 @@
   "video_yt": "videos/2026-12-06-sifao-yt.mp4",
   "thumb": "videos/2026-12-06-sifao-thumb.jpg",
   "cover_ms": 11667,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-06T22:38:49Z",
+  "yt_ok": true,
+  "yt_exec": "a45b8e215a154a94aa3d28512468506a",
+  "ig_ok": true,
+  "ig_id": "18001165205833762",
+  "ig_permalink": "https://www.instagram.com/reel/Dgn8fuutLPf/"
  },
  {
   "data": "2026-12-06",
