@@ -37,3 +37,28 @@ Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-fr
 Corrente: rio Pinheiros sem lugar para pilares no meio → pendurar a pista em cabos (estais) → um mastro só, em X, segura duas pistas curvas → cabos dos dois lados se equilibram → 144 estais amarelos.
 - ✅ Mastro de 138 m em X, 144 estais, duas pistas em curva no mesmo mastro, inaugurada em maio/2008 (Prefeitura de SP, Confea, Wikipedia).
 Fontes: https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744 · https://confea.org.br/sites/default/files/antigos/InovacaoTecnologicaDesenvolvimentoNacional.pdf
+
+### 17. Sifão do ralo — por que o banheiro não fede (casa)
+Corrente: cano reto do ralo ao esgoto → cheiro e barata sobem → curva em U segura um pouco de água → a água tapa o cano (FECHO HÍDRICO / SIFÃO) → ralo que fica muito tempo seco perde a água e volta a feder → jogar um copo d'água resolve.
+- ⚠️ altura mínima do fecho de 5 cm (50 mm) atribuída à NBR 8160 por fabricantes e apostila da CAPES; o texto da norma não foi lido — falar só "um pouquinho de água" ou "uns 5 centímetros" com "cerca de".
+Fontes: https://educapes.capes.gov.br/bitstream/capes/921421/2/Instala%C3%A7%C3%B5es%20prediais%20de%20esgoto%20sanit%C3%A1rio.pdf · https://mediahub.wavin.com/m/3258ae7aff615ab9/original/FT-Sifao.pdf
+
+### 18. Tomada de 3 furos — o fio terra (casa)
+Corrente: geladeira/máquina com carcaça de metal → fio desencapado encosta na lata → quem toca leva choque → terceiro furo liga a carcaça a um fio que vai até uma haste enterrada no chão (FIO TERRA / ATERRAMENTO) → a corrente escapa pela terra e o disjuntor desarma. Sem números.
+
+### 19. Ferro dentro do pilar e da viga (casa)
+Corrente: viga só de concreto → aperta bem, mas embaixo ela é puxada e racha → barras de aço embaixo (ARMADURA) seguram o puxão → estribos (anéis de ferro) amarram e seguram o corte → cobrimento de concreto protege o ferro da ferrugem. Sem números.
+
+### 20. Rufo — parede encostada no telhado (casa)
+Corrente: telhado encosta numa parede mais alta → chuva escorre pela parede e entra no encontro → mancha e goteira dentro → chapa dobrada presa na parede por cima da telha (RUFO) → água pula para cima da telha → parede seca. Sem números.
+
+### 21. Caimento do piso do box (casa)
+Corrente: piso do banheiro reto → água empoça e escorre para a porta → contrapiso inclinado para o ralo (CAIMENTO) → tudo corre para um ponto → impermeabilização embaixo, subindo na parede → água nunca chega no vizinho de baixo. Sem números.
+
+### 22. Respiro do esgoto — o cano no telhado (casa)
+Corrente: descarga desce com muita água → empurra e puxa o ar do cano → suga a água do sifão do ralo (glu-glu) e o cheiro volta → cano que sobe até o telhado deixa o ar entrar e sair (VENTILAÇÃO / RESPIRO) → sifão fica cheio. Sem números. (Fazer depois do #17.)
+
+### 23. MASP — o prédio pendurado sobre o vazio (grande obra)
+Corrente: terreno da Paulista precisava ficar livre (mirante para o centro) → prédio em cima, sem nada embaixo → 4 pilares só nas pontas → vão enorme: duas vigas gigantes de concreto protendido (cabos de aço esticados por dentro) → o andar de baixo fica pendurado nas vigas → praça coberta embaixo.
+- ✅ vão livre de cerca de 74 m, 4 pilares, 2 vigas de concreto protendido, inaugurado em 1968, projeto de Lina Bo Bardi com o engenheiro Figueiredo Ferraz (Correio Braziliense, USP e-disciplinas estudo de caso, Getty Keeping It Modern).
+Fontes: https://www.correiobraziliense.com.br/cbradar/como-foi-construido-o-vao-livre-do-masp/ · https://edisciplinas.usp.br/pluginfile.php/4401490/mod_resource/content/1/Estudo%20de%20caso%20-%20MASP.pdf · https://www.getty.edu/foundation/pdfs/kim/masp_%20sao_paulo_port.pdf
