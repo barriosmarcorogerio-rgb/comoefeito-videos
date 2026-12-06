@@ -161,7 +161,7 @@ export default {
     // mascote (só nos planos abertos)
     const PS = [[0, 'idle'], [C.voce - 0.2, 'point'], [C.sobe - 0.2, 'scared'], [C.cano3 - 0.2, 'thumb'], [C.fedor - 0.2, 'scared'], [C.banheiro2 - 0.4, 'up']];
     let pose = 'idle'; for (const [tt, p] of PS) if (t >= tt) pose = p; guy.pose(pose, t);
-    guy.root.visible = (t >= C.voce - 0.17 && t < C.desce1 - 0.34) || (t >= C.sobe - 0.17 && t < C.ai - 0.17) || (t >= C.cano3 - 0.17 && t < C.ninguem - 0.17)
+    guy.root.visible = (t >= C.voce - 0.17 && t < C.desce1 - 0.37) || (t >= C.sobe - 0.17 && t < C.ai - 0.17) || (t >= C.cano3 - 0.17 && t < C.ninguem - 0.17)
       || (t >= C.fedor - 0.17 && t < C.solucao - 0.17) || t >= C.banheiro2 - 0.34;
   },
   overlay(t, O, OV, K) {
