@@ -2,6 +2,14 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
+## Resumo da semana 30/11–06/12 (Tarefa C, 06/12 16h41)
+- **Publicados na semana**: 10 vídeos (caixa d'água, Itaipu, fundação, telhado, pingadeira, túnel imerso, junta de dilatação, chapisco + os 2 de 02/12), todos sem duplicar no YouTube (Make) e no Instagram (Graph API direto). Na fila: sifão (hoje 19h37), fio terra (amanhã 12h07).
+- **Instagram**: estável em 35–45 likes por Reel; o chapisco ("Por que o reboco DESCOLA da parede?") fez **62 likes em 4,5 h**, o melhor começo da semana. Casa com cena do dia a dia > grande obra (túnel 36, Itaipu 35). Pior: fundação (7) — título abstrato.
+- **YouTube**: travado — 0 inscritos, 102 views no total; Shorts novos com 0–2 views. O Instagram é o canal que anda.
+- **Comentários**: 0 com texto nos dois canais na semana. → Teste de CTA "JÁ VIU ISSO NA SUA CASA? 👇" nos vídeos de casa de 07 a 13/12.
+- **O que mudou no processo**: (1) mascote some junto com o corte de câmera (regra no PIPELINE/ESTILO — evitou 3 re-renders); (2) `template/captions.py` só pinta de amarelo o nome técnico inteiro em sequência (testado com as palavras do fio terra); (3) capa sem etiqueta na cabeça + quadro descido; (4) backlog reposto para 20 (12 novas: 9 casa, 3 grandes obras, números conferidos e fontes) e reordenado.
+- **Ritmo/cotas**: TTS 1 pedido por vídeo, nenhum 429 na semana; Make ~10 chamadas (publicação + métricas), dentro do plano grátis; render 3,2–4 s/quadro, dois renders em paralelo funcionaram (≈ 75 min cada). **Ritmo de 2 vídeos/dia se manteve — sem recomendação de mudança.**
+
 ## Tabela por vídeo (atualizada 06/12/2026 12h12 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
@@ -17,7 +25,7 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 | 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~40 h |
 | 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | 1 / 0 / 0 | 36 / 0 | ~24 h |
 | 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 44 / 0 | ~16,5 h |
-| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | (publicado agora) | (publicado agora) | 0 h |
+| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | 1 / 0 / 0 (16h41) | **62 / 0** (16h41) | ~4,5 h |
 
 Canal YouTube: 0 inscritos, 98 views no total, 13 vídeos (com o chapisco e o teste de 17/11).
 
@@ -70,3 +78,4 @@ Canal YouTube: 0 inscritos, 98 views no total, 13 vídeos (com o chapisco e o te
 - 06/12/2026 — produção (vídeo 1 de 2): "Por que o ralo do banheiro FEDE?" (sifão; 42 s; YT 4,6 MB). Antes: backlog com só 3 histórias → +7 novas (6 casa + MASP, vão de cerca de 74 m conferido). TTS: 1 pedido. Cena nova: banheiro em corte no 1º andar com canos transparentes. Correções na prévia: gancho sem cheiro saindo do ralo, canos sumindo contra a grama (parede de fundo no andar de baixo), mascote cortado nos planos abertos. No render: 2 quadros com o mascote no corte de câmera (f263, f889) — horários de sumir alinhados com os cortes, 16 quadros refeitos. Sem números.
 - 06/12/2026 — produção (vídeo 2 de 2): "Por que a tomada tem TRÊS buracos?" (fio terra; 37 s; YT 4,6 MB). TTS: 1 pedido. Cena nova: área de serviço em maquete de corte (terra embaixo, haste de cobre na face do corte). Correções na prévia: plugue preto tapando o gancho, câmera dentro do plugue no "o terceiro", close do fio descascado e da traseira da máquina ilegíveis (cabo passou a sair pela lateral), planos abertos apertados. Mascote sumindo junto com os cortes de câmera ajustado antes do fim do render (15 quadros refeitos); legenda: "de" e "fio" soltos ficavam amarelos (nomes reduzidos a terra/haste/aterramento). Sem números. Fila: chapisco (hoje 12h07), sifão (19h37), fio terra (amanhã 12h07). Backlog: 8 histórias — Tarefa C de hoje repõe até 20.
 - 06/12/2026 12h10 (B) — **publicado** "Por que o reboco DESCOLA da parede? #shorts" (chapisco): YouTube via Make (execução d45dd173…, status 1), Instagram https://www.instagram.com/reel/DgnJJXOyEWF/. Antes: logs do Make sem execução nova desde 22:38 UTC de ontem e chapisco ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: sifão 19h37, fio terra amanhã 12h07.
+- 06/12/2026 16h41 (C) — melhoria semanal: métricas (1 chamada ao webhook), pesquisa de padrões de shorts, ESTILO/PIPELINE atualizados (mascote x corte, capa, CTA de teste), `template/captions.py` corrigido (nome técnico inteiro), backlog 8 → 20 com fontes.
