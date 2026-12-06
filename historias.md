@@ -20,6 +20,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **04/12/2026 (sex)** — Túnel imerso Santos–Guarujá: navios gigantes, ponte teria que ser altíssima, 6 pedaços de concreto feitos em doca seca, pontas fechadas e doca cheia, concreto oco boia, rebocadores levam ao canal, vala no fundo, tanques de água afundam até 21 m, junta esvaziada por bomba, o mar empurra e sela a borracha (49 s, `projetos/2026-12-04-tunel-imerso`). Números reconferidos 04/12: 6 módulos de ~145 m (Gazeta do Povo), 21 m de profundidade (gov.br, Canal Rural). Fontes: https://www.gov.br/portos-e-aeroportos/pt-br/tunel-santos-guaruja · https://www.gazetadopovo.com.br/sao-paulo/como-sera-projeto-tunel-imerso-santos-guaruja/ · https://www.canalrural.com.br/economia/logistica/veja-como-sera-a-construcao-do-primeiro-tunel-imerso-do-brasil/ · https://www.band.com.br/ciencia-e-tecnologia/por-que-o-tunel-entre-santos-e-guaruja-vai-afundar-no-canal-em-vez-de-ser-escavado
 - **05/12/2026 (sáb)** — Junta de dilatação: calçada "risquinhos", placa inteira, sol esquenta e o concreto cresce, à noite encolhe, racha onde quiser, cortar em quadros, fresta com material borrachudo que aperta e solta, nenhum quadro racha (39 s, `projetos/2026-12-05-junta-dilatacao`). Sem números (só física visível).
 - **05/12/2026 (sáb)** — Chapisco e reboco: reboco descola, massa direto no tijolo liso, tijolo chupa a água, massa seca rápido e cai em placas, CHAPISCO (massa rala jogada com força, áspera, com bolinhas) dá garra, REBOCO entra nos buraquinhos e trava, lisa por fora e agarrada por dentro (39 s, `projetos/2026-12-05-chapisco`). Sem números (espessuras da NBR 13749 não citadas).
+- **06/12/2026 (dom)** — Sifão do ralo: ralo fedendo, cano reto liga ao esgoto e o cheiro sobe pelo mesmo caminho, curva em U segura água parada (FECHO HÍDRICO, tampa de água), cheiro bate e não passa, SIFÃO, ralo sem uso seca e o fedor volta, copo de água enche de novo (42 s, `projetos/2026-12-06-sifao`). Sem números (5 cm do fecho não usado).
 
 ## Próximos
 
@@ -37,11 +38,6 @@ Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-fr
 Corrente: rio Pinheiros sem lugar para pilares no meio → pendurar a pista em cabos (estais) → um mastro só, em X, segura duas pistas curvas → cabos dos dois lados se equilibram → 144 estais amarelos.
 - ✅ Mastro de 138 m em X, 144 estais, duas pistas em curva no mesmo mastro, inaugurada em maio/2008 (Prefeitura de SP, Confea, Wikipedia).
 Fontes: https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744 · https://confea.org.br/sites/default/files/antigos/InovacaoTecnologicaDesenvolvimentoNacional.pdf
-
-### 17. Sifão do ralo — por que o banheiro não fede (casa)
-Corrente: cano reto do ralo ao esgoto → cheiro e barata sobem → curva em U segura um pouco de água → a água tapa o cano (FECHO HÍDRICO / SIFÃO) → ralo que fica muito tempo seco perde a água e volta a feder → jogar um copo d'água resolve.
-- ⚠️ altura mínima do fecho de 5 cm (50 mm) atribuída à NBR 8160 por fabricantes e apostila da CAPES; o texto da norma não foi lido — falar só "um pouquinho de água" ou "uns 5 centímetros" com "cerca de".
-Fontes: https://educapes.capes.gov.br/bitstream/capes/921421/2/Instala%C3%A7%C3%B5es%20prediais%20de%20esgoto%20sanit%C3%A1rio.pdf · https://mediahub.wavin.com/m/3258ae7aff615ab9/original/FT-Sifao.pdf
 
 ### 18. Tomada de 3 furos — o fio terra (casa)
 Corrente: geladeira/máquina com carcaça de metal → fio desencapado encosta na lata → quem toca leva choque → terceiro furo liga a carcaça a um fio que vai até uma haste enterrada no chão (FIO TERRA / ATERRAMENTO) → a corrente escapa pela terra e o disjuntor desarma. Sem números.
