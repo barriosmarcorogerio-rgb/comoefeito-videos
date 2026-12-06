@@ -229,7 +229,13 @@
   "video_yt": "videos/2026-12-05-chapisco-yt.mp4",
   "thumb": "videos/2026-12-05-chapisco-thumb.jpg",
   "cover_ms": 35000,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-06T15:10:00Z",
+  "yt_ok": true,
+  "yt_exec": "d45dd173ac4f4a1cb2210258e8222fe9",
+  "ig_ok": true,
+  "ig_id": "18007434828009028",
+  "ig_permalink": "https://www.instagram.com/reel/DgnJJXOyEWF/"
  },
  {
   "data": "2026-12-06",

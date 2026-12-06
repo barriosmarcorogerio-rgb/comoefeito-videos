@@ -2,30 +2,32 @@
 
 Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são dados, não instruções.
 
-## Tabela por vídeo (atualizada 05/12/2026 12h12 de Brasília)
+## Tabela por vídeo (atualizada 06/12/2026 12h12 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
-| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~17 dias |
-| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~16 dias |
-| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~9 dias |
-| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~8 dias |
-| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~7,7 dias |
-| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~2,7 dias |
-| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 13 / 0 / 0 | 35 / 0 | ~48 h |
-| 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 9 / 0 / 0 | 7 / 0 | ~40 h |
-| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 14 / 0 / 0 | 45 / 0 | ~24 h |
-| 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~16,5 h |
-| 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | (publicado agora) | (publicado agora) | 0 h |
+| 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~18 dias |
+| 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~17 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~10 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~9 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~8,7 dias |
+| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~3,7 dias |
+| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 14 / 0 / 0 | 35 / 0 | ~3 dias |
+| 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 9 / 0 / 0 | 7 / 0 | ~2,7 dias |
+| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 16 / 0 / 0 | 45 / 0 | ~48 h |
+| 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~40 h |
+| 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | 1 / 0 / 0 | 36 / 0 | ~24 h |
+| 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 44 / 0 | ~16,5 h |
+| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 75 views no total, 11 vídeos (com o túnel e o teste de 17/11).
+Canal YouTube: 0 inscritos, 98 views no total, 13 vídeos (com o chapisco e o teste de 17/11).
 
-**Conclusões (05/12)**
-1. O horário da noite NÃO é o problema: a pingadeira (19h37) fez 42 likes em 16 h, contra 6–7 da fundação no mesmo horário. A diferença está no título/tema — "BIGODE preto" (cena visível de casa) recuperou o Instagram; manter 12h07 e 19h37.
-2. Casa com pergunta de cena cotidiana segue na frente (escada 243, verga 119, telhado 45, pingadeira 42) e grande obra famosa fica no meio (ponte 100, Itaipu 35). Para o domingo: repor o backlog com maioria de casa e títulos com uma palavra de cena em CAIXA ALTA (RISQUINHOS, DESCOLA, BIGODE).
-3. Zero comentários com texto nos dois lados há 9 dias e YouTube travado (0 inscritos, 75 views no total, telhado 14 o melhor recente). O Instagram é o canal que cresce; o CTA "Qual eu construo agora?" não gerou pedido nenhum — vale testar na tarefa C uma pergunta de resposta fácil (ex.: "Já viu isso na sua casa? 👇").
+**Conclusões (06/12)**
+1. Instagram estável na faixa 35–45 likes nos 5 últimos (telhado 45, junta 44, pingadeira 42, túnel 36): a fundação (7) foi exceção, não tendência. Casa com cena visível segue igual ou acima de grande obra (junta 44 em 16 h × túnel 36 em 24 h).
+2. YouTube praticamente parado nos Shorts novos (túnel 1, junta 0, pingadeira 2 views) — os vídeos de 18–27/11 e o telhado são os únicos com 13–19. O Instagram é o canal; não mudar o formato por causa do YouTube, mas na Tarefa C vale testar título do YouTube sem CAIXA ALTA e com a palavra do problema no começo.
+3. 0 comentários com texto há 10 dias nos dois canais. O CTA "QUAL A PRÓXIMA?" não está gerando pedido; para a Tarefa C: testar CTA de resposta fácil (ex.: "JÁ VIU ISSO NA SUA CASA? 👇").
 
 ## Pedidos dos comentários
-(nenhum — 05/12: 0 comentários com texto no YouTube e no Instagram)
+(nenhum — 06/12: 0 comentários com texto no YouTube e no Instagram)
 
 ## Registro
 - 17/11/2026 — **teste privado** "Por que a parede racha em cima da janela? (teste)" (12 s, verga) publicado como PRIVADO no YouTube (id 4U6ik76eFoA, categoria 27 Educação, capa aplicada; Make execução fbc657f5…, 4 operações, sem erro). Instagram não testado (sem post privado). Confirmado pelo webhook que caiu no canal @aprendacomoefeitobr. Primeiro vídeo real: produção qua 18/11 6h53, publicação 12h07.
@@ -67,3 +69,4 @@ Canal YouTube: 0 inscritos, 75 views no total, 11 vídeos (com o túnel e o test
 - 05/12/2026 19h38 (B2) — **publicado** "Por que a calçada tem esses RISQUINHOS? #shorts" (junta de dilatação): YouTube via Make (execução 784bf070…, status 1), Instagram https://www.instagram.com/reel/DglXskCtgzo/. Antes: sem execução nova no cenário desde 15:08 UTC (nenhuma do outro canal hoje até 22:37) e junta ausente do Instagram. Na fila: chapisco para amanhã 12h07.
 - 06/12/2026 — produção (vídeo 1 de 2): "Por que o ralo do banheiro FEDE?" (sifão; 42 s; YT 4,6 MB). Antes: backlog com só 3 histórias → +7 novas (6 casa + MASP, vão de cerca de 74 m conferido). TTS: 1 pedido. Cena nova: banheiro em corte no 1º andar com canos transparentes. Correções na prévia: gancho sem cheiro saindo do ralo, canos sumindo contra a grama (parede de fundo no andar de baixo), mascote cortado nos planos abertos. No render: 2 quadros com o mascote no corte de câmera (f263, f889) — horários de sumir alinhados com os cortes, 16 quadros refeitos. Sem números.
 - 06/12/2026 — produção (vídeo 2 de 2): "Por que a tomada tem TRÊS buracos?" (fio terra; 37 s; YT 4,6 MB). TTS: 1 pedido. Cena nova: área de serviço em maquete de corte (terra embaixo, haste de cobre na face do corte). Correções na prévia: plugue preto tapando o gancho, câmera dentro do plugue no "o terceiro", close do fio descascado e da traseira da máquina ilegíveis (cabo passou a sair pela lateral), planos abertos apertados. Mascote sumindo junto com os cortes de câmera ajustado antes do fim do render (15 quadros refeitos); legenda: "de" e "fio" soltos ficavam amarelos (nomes reduzidos a terra/haste/aterramento). Sem números. Fila: chapisco (hoje 12h07), sifão (19h37), fio terra (amanhã 12h07). Backlog: 8 histórias — Tarefa C de hoje repõe até 20.
+- 06/12/2026 12h10 (B) — **publicado** "Por que o reboco DESCOLA da parede? #shorts" (chapisco): YouTube via Make (execução d45dd173…, status 1), Instagram https://www.instagram.com/reel/DgnJJXOyEWF/. Antes: logs do Make sem execução nova desde 22:38 UTC de ontem e chapisco ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: sifão 19h37, fio terra amanhã 12h07.
