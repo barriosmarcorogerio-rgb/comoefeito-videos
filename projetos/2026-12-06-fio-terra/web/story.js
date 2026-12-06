@@ -144,7 +144,7 @@ export default {
     const PS = [[0, 'idle'], [C.salvar, 'thumb'], [C.dia - 0.2, 'idle'], [C.mao - 0.25, 'point'], [C.choque - 0.25, 'scared'], [C.ele1 - 0.2, 'idle'], [C.foge - 0.4, 'point'], [C.nao, 'thumb'], [C.voce3 + 0.2, 'up']];
     let pose = 'idle'; for (const [tt, p] of PS) if (t >= tt) pose = p; guy.pose(pose, t);
     const shake = t >= C.corrente1 && t < C.solucao - 0.3 ? 0.012 * Math.sin(t * 90) : 0; guy.root.position.x = 0.42 + shake;
-    guy.root.visible = !(t < C.salvar + 0.13 || (t >= C.dia - 0.17 && t < C.maquina2 - 0.17) || (t >= C.solucao - 0.17 && t < C.ele1 - 0.17) || (t >= C.esse - 0.17 && t < C.agora - 0.17));
+    guy.root.visible = !(t < C.salvar + 0.13 || (t >= C.dia - 0.2 && t < C.maquina2 - 0.17) || (t >= C.solucao - 0.2 && t < C.ele1 - 0.17) || (t >= C.esse - 0.2 && t < C.agora - 0.17));
   },
   overlay(t, O, OV, K) {
     const w = (a, b) => (t >= a && t < b ? 1 : 0) * K.prog(t, a, 0.2);

@@ -21,6 +21,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **05/12/2026 (sáb)** — Junta de dilatação: calçada "risquinhos", placa inteira, sol esquenta e o concreto cresce, à noite encolhe, racha onde quiser, cortar em quadros, fresta com material borrachudo que aperta e solta, nenhum quadro racha (39 s, `projetos/2026-12-05-junta-dilatacao`). Sem números (só física visível).
 - **05/12/2026 (sáb)** — Chapisco e reboco: reboco descola, massa direto no tijolo liso, tijolo chupa a água, massa seca rápido e cai em placas, CHAPISCO (massa rala jogada com força, áspera, com bolinhas) dá garra, REBOCO entra nos buraquinhos e trava, lisa por fora e agarrada por dentro (39 s, `projetos/2026-12-05-chapisco`). Sem números (espessuras da NBR 13749 não citadas).
 - **06/12/2026 (dom)** — Sifão do ralo: ralo fedendo, cano reto liga ao esgoto e o cheiro sobe pelo mesmo caminho, curva em U segura água parada (FECHO HÍDRICO, tampa de água), cheiro bate e não passa, SIFÃO, ralo sem uso seca e o fedor volta, copo de água enche de novo (42 s, `projetos/2026-12-06-sifao`). Sem números (5 cm do fecho não usado).
+- **06/12/2026 (dom)** — Fio terra: tomada de três buracos, máquina de lavar com carcaça de metal, fio descasca e encosta na lata, máquina eletrificada, choque passa por você até o chão, fio a mais preso na carcaça desce até a HASTE DE ATERRAMENTO, FIO TERRA é o caminho fácil, terceiro buraco, corrente foge pelo terra (37 s, `projetos/2026-12-06-fio-terra`). Sem números.
 
 ## Próximos
 
@@ -38,9 +39,6 @@ Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-fr
 Corrente: rio Pinheiros sem lugar para pilares no meio → pendurar a pista em cabos (estais) → um mastro só, em X, segura duas pistas curvas → cabos dos dois lados se equilibram → 144 estais amarelos.
 - ✅ Mastro de 138 m em X, 144 estais, duas pistas em curva no mesmo mastro, inaugurada em maio/2008 (Prefeitura de SP, Confea, Wikipedia).
 Fontes: https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744 · https://confea.org.br/sites/default/files/antigos/InovacaoTecnologicaDesenvolvimentoNacional.pdf
-
-### 18. Tomada de 3 furos — o fio terra (casa)
-Corrente: geladeira/máquina com carcaça de metal → fio desencapado encosta na lata → quem toca leva choque → terceiro furo liga a carcaça a um fio que vai até uma haste enterrada no chão (FIO TERRA / ATERRAMENTO) → a corrente escapa pela terra e o disjuntor desarma. Sem números.
 
 ### 19. Ferro dentro do pilar e da viga (casa)
 Corrente: viga só de concreto → aperta bem, mas embaixo ela é puxada e racha → barras de aço embaixo (ARMADURA) seguram o puxão → estribos (anéis de ferro) amarram e seguram o corte → cobrimento de concreto protege o ferro da ferrugem. Sem números.
