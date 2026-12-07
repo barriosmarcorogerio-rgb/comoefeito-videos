@@ -23,14 +23,10 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **06/12/2026 (dom)** — Sifão do ralo: ralo fedendo, cano reto liga ao esgoto e o cheiro sobe pelo mesmo caminho, curva em U segura água parada (FECHO HÍDRICO, tampa de água), cheiro bate e não passa, SIFÃO, ralo sem uso seca e o fedor volta, copo de água enche de novo (42 s, `projetos/2026-12-06-sifao`). Sem números (5 cm do fecho não usado).
 - **06/12/2026 (dom)** — Fio terra: tomada de três buracos, máquina de lavar com carcaça de metal, fio descasca e encosta na lata, máquina eletrificada, choque passa por você até o chão, fio a mais preso na carcaça desce até a HASTE DE ATERRAMENTO, FIO TERRA é o caminho fácil, terceiro buraco, corrente foge pelo terra (37 s, `projetos/2026-12-06-fio-terra`). Sem números.
 - **07/12/2026 (seg)** — Disjuntor: fritadeira, chaleira e micro-ondas na mesma tomada, muita corrente no mesmo fio, fio esquenta, capa derrete, fogo, DISJUNTOR sente o fio esquentando e desarma, fio da tomada (2,5 mm²) mais grosso que o da lâmpada (1,5 mm²) (37 s, `projetos/2026-12-07-disjuntor`). Números (só nas etiquetas): 2,5 e 1,5 mm² (NBR 5410 via Sienge/O Setor Elétrico). 1º vídeo com o CTA de teste "JÁ VIU ISSO NA SUA CASA? 👇".
+- **07/12/2026 (seg)** — Cristo Redentor: braços sem nada embaixo, pedra maciça pesaria demais e o braço quebraria no ombro, esqueleto oco de CONCRETO ARMADO, cada braço é uma viga em BALANÇO segurada pelo ferro de cima, pele de triângulos de PEDRA-SABÃO, para-raios na cabeça e nos braços (42 s, `projetos/2026-12-07-cristo`). Números reconferidos 07/12: 30 m + 8 m de pedestal, 28 m de braço a braço, desde 1931 (New7Wonders via Cultura Genial/Toda Matéria, Wikipedia). Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-franca-confira-essa-e-outras-curiosidades-sobre-o-cristo-redentor · https://structurae.net/en/structures/christ-the-redeemer
 
 ## Próximos
 Ordem revista na Tarefa C de 06/12: próximos 3 = disjuntor (casa), Cristo Redentor (grande obra), ferro na viga (casa). One Tower foi pro fim (estacas ainda ⚠️).
-
-### 14. Cristo Redentor (grande obra)
-Corrente: estátua no alto do morro → vento e raios → esqueleto de concreto armado por dentro (não é pedra maciça) → braços de 28 m em balanço → pele de mosaico de pedra-sabão em triângulos → para-raios.
-- ✅ 30 m de estátua + 8 m de pedestal, braços de 28 m, ~1.145 t, concreto armado coberto de pedra-sabão, inaugurado em 12/10/1931 (Wikipedia/Structurae, National Geographic Brasil, Agência Brasil; algumas fontes divergem no peso — dizer "mais de mil toneladas").
-Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-franca-confira-essa-e-outras-curiosidades-sobre-o-cristo-redentor · https://structurae.net/en/structures/christ-the-redeemer
 
 ### 19. Ferro dentro do pilar e da viga (casa)
 Corrente: viga só de concreto → aperta bem, mas embaixo ela é puxada e racha → barras de aço embaixo (ARMADURA) seguram o puxão → estribos (anéis de ferro) amarram e seguram o corte → cobrimento de concreto protege o ferro da ferrugem. Sem números.

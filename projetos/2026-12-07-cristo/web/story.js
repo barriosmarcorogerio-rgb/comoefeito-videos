@@ -96,7 +96,7 @@ export default {
       k(C.e2 - 0.17, [2.3, 3.0, 2.6], [0.75, SH - 0.1, 0], 46), k(C.solucao - 0.2, [2.05, 3.05, 2.35], [0.75, SH - 0.1, 0], 46),     // braço quebra no ombro
       k(C.solucao - 0.17, [2.7, 2.3, 4.3], [0, 2.3, 0], 50), k(C.cada2 - 0.2, [-1.7, 2.4, 4.5], [0, 2.3, 0], 50),                    // esqueleto de concreto armado (órbita)
       k(C.cada2 - 0.17, [0.75, SH + 0.15, 3.1], RA, 46), k(C.peso - 0.2, [0.62, SH + 0.15, 2.9], RA, 46),                              // BALANÇO
-      k(C.peso - 0.17, [0.85, SH + 0.55, 2.7], RA, 46), k(C.por - 0.2, [0.7, SH + 0.55, 2.55], RA, 46),                               // peso puxa, ferro segura
+      k(C.peso - 0.17, [1.15, SH + 0.45, 2.75], [0.85, SH - 0.15, 0], 46), k(C.por - 0.2, [1.0, SH + 0.45, 2.6], [0.85, SH - 0.15, 0], 46),                               // peso puxa, ferro segura
       k(C.por - 0.17, [0.7, SH - 0.1, 1.35], [0.45, SH - 0.05, 0], 44), k(C.como2 - 0.2, [0.5, SH - 0.05, 1.15], [0.35, SH - 0.05, 0], 44), // pele de triângulos
       k(C.como2 - 0.17, [2.0, 0.8, 7.2], [0.15, 2.1, 0], 50), k(C.sao - 0.2, [1.8, 0.75, 7.0], [0.15, 2.1, 0], 50),                        // raios (mascote)
       ...HERO(C.sao - 0.17, DUR),                                                                                                     // números + final
