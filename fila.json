@@ -265,7 +265,13 @@
   "video_yt": "videos/2026-12-06-fio-terra-yt.mp4",
   "thumb": "videos/2026-12-06-fio-terra-thumb.jpg",
   "cover_ms": 16200,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-07T15:09:56Z",
+  "yt_ok": true,
+  "yt_exec": "c6aa3a0297eb44e8aea8f11edc296f7b",
+  "ig_ok": true,
+  "ig_id": "18173068270475039",
+  "ig_permalink": "https://www.instagram.com/reel/Dgpt4aBBsp1/"
  },
  {
   "data": "2026-12-07",

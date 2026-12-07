@@ -10,7 +10,7 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 - **O que mudou no processo**: (1) mascote some junto com o corte de câmera (regra no PIPELINE/ESTILO — evitou 3 re-renders); (2) `template/captions.py` só pinta de amarelo o nome técnico inteiro em sequência (testado com as palavras do fio terra); (3) capa sem etiqueta na cabeça + quadro descido; (4) backlog reposto para 20 (12 novas: 9 casa, 3 grandes obras, números conferidos e fontes) e reordenado.
 - **Ritmo/cotas**: TTS 1 pedido por vídeo, nenhum 429 na semana; Make ~10 chamadas (publicação + métricas), dentro do plano grátis; render 3,2–4 s/quadro, dois renders em paralelo funcionaram (≈ 75 min cada). **Ritmo de 2 vídeos/dia se manteve — sem recomendação de mudança.**
 
-## Tabela por vídeo (atualizada 06/12/2026 12h12 de Brasília)
+## Tabela por vídeo (atualizada 07/12/2026 12h12 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
 | 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~18 dias |
@@ -23,19 +23,21 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 | 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 9 / 0 / 0 | 7 / 0 | ~2,7 dias |
 | 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 16 / 0 / 0 | 45 / 0 | ~48 h |
 | 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~40 h |
-| 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | 1 / 0 / 0 | 36 / 0 | ~24 h |
-| 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 44 / 0 | ~16,5 h |
-| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | 1 / 0 / 0 (16h41) | **62 / 0** (16h41) | ~4,5 h |
+| 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | 5 / 0 / 0 | 36 / 0 | ~48 h |
+| 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 45 / 0 | ~40 h |
+| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | **22** / 0 / 0 | **62 / 0** | ~24 h |
+| 06/12 | Sifão (19h37) — IG Dgn8fuutLPf | 42 s | 3 / 0 / 0 | 43 / 0 | ~16,5 h |
+| 07/12 | Fio terra — IG Dgpt4aBBsp1 | 37 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 98 views no total, 13 vídeos (com o chapisco e o teste de 17/11).
+Canal YouTube: 0 inscritos, 108 views no total, 15 vídeos (com o fio terra e o teste de 17/11).
 
-**Conclusões (06/12)**
-1. Instagram estável na faixa 35–45 likes nos 5 últimos (telhado 45, junta 44, pingadeira 42, túnel 36): a fundação (7) foi exceção, não tendência. Casa com cena visível segue igual ou acima de grande obra (junta 44 em 16 h × túnel 36 em 24 h).
-2. YouTube praticamente parado nos Shorts novos (túnel 1, junta 0, pingadeira 2 views) — os vídeos de 18–27/11 e o telhado são os únicos com 13–19. O Instagram é o canal; não mudar o formato por causa do YouTube, mas na Tarefa C vale testar título do YouTube sem CAIXA ALTA e com a palavra do problema no começo.
-3. 0 comentários com texto há 10 dias nos dois canais. O CTA "QUAL A PRÓXIMA?" não está gerando pedido; para a Tarefa C: testar CTA de resposta fácil (ex.: "JÁ VIU ISSO NA SUA CASA? 👇").
+**Conclusões (07/12)**
+1. O chapisco ("Por que o reboco DESCOLA da parede?") é o melhor vídeo recente nos DOIS canais: 62 likes no Instagram e 22 views no YouTube em 24 h (o melhor YouTube desde o laje de 19/11). Pergunta de casa com verbo de problema em CAIXA ALTA (DESCOLA) funciona — repetir o padrão (ex.: "Por que o disjuntor DESARMA sozinho?" já está na fila).
+2. Instagram segue estável: sifão 43 em 16 h, junta 45, pingadeira 42 — o piso de casa é ~40–45; grande obra (túnel 36) fica abaixo. Cristo Redentor amanhã testa se uma grande obra muito famosa quebra esse padrão.
+3. Ainda 0 comentários com texto. O teste do CTA "JÁ VIU ISSO NA SUA CASA? 👇" começa com o disjuntor (hoje 19h37); avaliar no domingo.
 
 ## Pedidos dos comentários
-(nenhum — 06/12: 0 comentários com texto no YouTube e no Instagram)
+(nenhum — 07/12: 0 comentários com texto no YouTube e no Instagram)
 
 ## Registro
 - 17/11/2026 — **teste privado** "Por que a parede racha em cima da janela? (teste)" (12 s, verga) publicado como PRIVADO no YouTube (id 4U6ik76eFoA, categoria 27 Educação, capa aplicada; Make execução fbc657f5…, 4 operações, sem erro). Instagram não testado (sem post privado). Confirmado pelo webhook que caiu no canal @aprendacomoefeitobr. Primeiro vídeo real: produção qua 18/11 6h53, publicação 12h07.
@@ -82,3 +84,4 @@ Canal YouTube: 0 inscritos, 98 views no total, 13 vídeos (com o chapisco e o te
 - 06/12/2026 19h38 (B2) — **publicado** "Por que o ralo do banheiro FEDE? #shorts" (sifão): YouTube via Make (execução a45b8e21…, status 1), Instagram https://www.instagram.com/reel/Dgn8fuutLPf/. Antes: sem execução nova no cenário desde 15:08 UTC e sifão ausente do Instagram. Na fila: fio terra para amanhã 12h07.
 - 07/12/2026 — produção (vídeo 1 de 2): "Por que o disjuntor DESARMA sozinho?" (disjuntor; 37 s; YT 4,5 MB). TTS: 1 pedido. Cena nova: cozinha com eletroduto transparente, quadro de luz e mostruário de fios em corte. Correções na prévia: planos abertos cortavam cozinha e mascote, closes do quadro perto demais, mostruário dos fios mal enquadrado, CTA "JÁ VIU ISSO NA SUA CASA?" saía da tela (kit e template: CTA agora quebra linha e diminui até caber). Render sem aviso. Números conferidos: 2,5/1,5 mm².
 - 07/12/2026 — produção (vídeo 2 de 2): "Como os braços do Cristo Redentor não caem?" (Cristo; 42 s; YT 4,4 MB). TTS: 1 pedido. Cena nova: Corcovado com mirante, mar e morro ao fundo; estátua com pele de triângulos que fica transparente e mostra o esqueleto. Correções na prévia: estátua parecia uma cruz/torre (refeita com túnica, mangas caídas, ombros, cabeça com cabelo e barba), mascote cortado e cruzado pela grade do mirante (grade tirada), braço em balanço sem o núcleo no quadro. Depois do render: seta do PESO fora da tela no plano "puxa a mão" — câmera recentrada, 121 quadros refeitos. Números reconferidos (30 m + 8 m, 28 m, 1931). Fila: fio terra (hoje 12h07), disjuntor (19h37), Cristo (amanhã 12h07).
+- 07/12/2026 12h10 (B) — **publicado** "Por que a tomada tem TRÊS buracos? #shorts" (fio terra): YouTube via Make (execução c6aa3a02…, status 1), Instagram https://www.instagram.com/reel/Dgpt4aBBsp1/. Antes: logs do Make sem execução nova desde 22:38 UTC de ontem e fio terra ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: disjuntor 19h37, Cristo amanhã 12h07.
