@@ -22,14 +22,10 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **05/12/2026 (sáb)** — Chapisco e reboco: reboco descola, massa direto no tijolo liso, tijolo chupa a água, massa seca rápido e cai em placas, CHAPISCO (massa rala jogada com força, áspera, com bolinhas) dá garra, REBOCO entra nos buraquinhos e trava, lisa por fora e agarrada por dentro (39 s, `projetos/2026-12-05-chapisco`). Sem números (espessuras da NBR 13749 não citadas).
 - **06/12/2026 (dom)** — Sifão do ralo: ralo fedendo, cano reto liga ao esgoto e o cheiro sobe pelo mesmo caminho, curva em U segura água parada (FECHO HÍDRICO, tampa de água), cheiro bate e não passa, SIFÃO, ralo sem uso seca e o fedor volta, copo de água enche de novo (42 s, `projetos/2026-12-06-sifao`). Sem números (5 cm do fecho não usado).
 - **06/12/2026 (dom)** — Fio terra: tomada de três buracos, máquina de lavar com carcaça de metal, fio descasca e encosta na lata, máquina eletrificada, choque passa por você até o chão, fio a mais preso na carcaça desce até a HASTE DE ATERRAMENTO, FIO TERRA é o caminho fácil, terceiro buraco, corrente foge pelo terra (37 s, `projetos/2026-12-06-fio-terra`). Sem números.
+- **07/12/2026 (seg)** — Disjuntor: fritadeira, chaleira e micro-ondas na mesma tomada, muita corrente no mesmo fio, fio esquenta, capa derrete, fogo, DISJUNTOR sente o fio esquentando e desarma, fio da tomada (2,5 mm²) mais grosso que o da lâmpada (1,5 mm²) (37 s, `projetos/2026-12-07-disjuntor`). Números (só nas etiquetas): 2,5 e 1,5 mm² (NBR 5410 via Sienge/O Setor Elétrico). 1º vídeo com o CTA de teste "JÁ VIU ISSO NA SUA CASA? 👇".
 
 ## Próximos
 Ordem revista na Tarefa C de 06/12: próximos 3 = disjuntor (casa), Cristo Redentor (grande obra), ferro na viga (casa). One Tower foi pro fim (estacas ainda ⚠️).
-
-### 24. Disjuntor que desarma — a grossura do fio (casa)
-Corrente: liga chuveiro, ferro e micro na mesma tomada → muita corrente num fio fino → o fio esquenta, a capa derrete e pega fogo → DISJUNTOR: chave que sente o excesso e desliga sozinha → fio da tomada mais grosso que o da lâmpada.
-- ✅ tomadas de uso geral: fio de no mínimo 2,5 mm²; iluminação: 1,5 mm² (NBR 5410, tabela de seção mínima — Sienge, O Setor Elétrico, IFRN). Falar "o fio da tomada é mais grosso que o da lâmpada"; o número pode ir na etiqueta.
-Fontes: https://sienge.com.br/blog/nbr-5410/ · https://www.osetoreletrico.com.br/a-divisao-da-instalacao-em-circuitos-conforme-a-abnt-nbr-54102004/
 
 ### 14. Cristo Redentor (grande obra)
 Corrente: estátua no alto do morro → vento e raios → esqueleto de concreto armado por dentro (não é pedra maciça) → braços de 28 m em balanço → pele de mosaico de pedra-sabão em triângulos → para-raios.
