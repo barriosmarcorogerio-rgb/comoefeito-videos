@@ -283,7 +283,13 @@
   "video_yt": "videos/2026-12-07-disjuntor-yt.mp4",
   "thumb": "videos/2026-12-07-disjuntor-thumb.jpg",
   "cover_ms": 14167,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-07T22:38:31Z",
+  "yt_ok": true,
+  "yt_exec": "8f82bcf5c58e4675ba2157bda738bbda",
+  "ig_ok": true,
+  "ig_id": "17938302660143269",
+  "ig_permalink": "https://www.instagram.com/reel/DgqhQSkg_8R/"
  },
  {
   "data": "2026-12-07",
