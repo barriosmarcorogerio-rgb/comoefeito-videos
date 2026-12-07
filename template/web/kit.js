@@ -568,8 +568,11 @@ export function overlay(ctx, camera, W, H) {
     /** texto de CTA no alto */
     cta(text, a = 1) {
       if (a <= 0) return; ctx.save(); ctx.globalAlpha = clamp(a * 2); const s = backOut(a); ctx.translate(W / 2, H * 0.17); ctx.scale(s, s);
-      ctx.font = `900 96px ${F}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-      ctx.lineWidth = 22; ctx.strokeStyle = '#1b1f2a'; ctx.strokeText(text, 0, 0); ctx.fillStyle = '#ffffff'; ctx.fillText(text, 0, 0); ctx.restore();
+      // aceita '\n' (2 linhas) e diminui a fonte até caber em 90% da largura
+      const lines = String(text).split('\n'); let fs = 96; ctx.font = `900 ${fs}px ${F}`;
+      const wmax = Math.max(...lines.map((l) => ctx.measureText(l).width)); if (wmax > W * 0.9) { fs = Math.floor(fs * W * 0.9 / wmax); ctx.font = `900 ${fs}px ${F}`; }
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = fs * 0.23; ctx.strokeStyle = '#1b1f2a'; ctx.fillStyle = '#ffffff';
+      lines.forEach((l, i) => { const y = (i - (lines.length - 1) / 2) * fs * 1.12; ctx.strokeText(l, 0, y); ctx.fillText(l, 0, y); }); ctx.restore();
     },
     confetti(t, a = 1) {
       if (a <= 0) return; const r = rng(9); const cols = ['#ffd23f', '#ef476f', '#06d6a0', '#118ab2', '#f28a1c'];
