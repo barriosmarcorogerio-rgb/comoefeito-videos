@@ -301,6 +301,12 @@
   "video_yt": "videos/2026-12-07-cristo-yt.mp4",
   "thumb": "videos/2026-12-07-cristo-thumb.jpg",
   "cover_ms": 3500,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-09T15:09:20Z",
+  "yt_ok": true,
+  "yt_exec": "d2ed2c1fa47d47438d3fc82849dcc878",
+  "ig_ok": true,
+  "ig_id": "18085282139718864",
+  "ig_permalink": "https://www.instagram.com/reel/Dgu3cOYg_HQ/"
  }
 ]
