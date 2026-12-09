@@ -319,7 +319,13 @@
   "video_yt": "videos/2026-12-09-ferro-viga-yt.mp4",
   "thumb": "videos/2026-12-09-ferro-viga-thumb.jpg",
   "cover_ms": 3333,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-09T22:38:23Z",
+  "yt_ok": true,
+  "yt_exec": "91607457212f4ef4bd3f44affbde570e",
+  "ig_ok": true,
+  "ig_id": "17996833803083905",
+  "ig_permalink": "https://www.instagram.com/reel/Dgvq1EYpXNg/"
  },
  {
   "data": "2026-12-09",
