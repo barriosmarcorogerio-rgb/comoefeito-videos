@@ -5,6 +5,8 @@ Formato: corrente "Se você… / Mas… / Então você… / Esse é o…" (ver `
 Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domingo.
 
 ## Já publicados
+- **10/12/2026 (qui)** — Caixa de gordura: pia entope, gordura quente desce pelo cano, esfria e vira pasta dura, gruda camada por camada, CAIXA DE GORDURA no caminho, gordura boia, água sai pelo cano mergulhado, tampa para tirar a crosta (38 s, `projetos/2026-12-10-caixa-gordura`). Sem números.
+- **10/12/2026 (qui)** — Calha: chuva despenca na porta, CALHA junta a água do telhado, calha retinha empoça/transborda/enferruja, CAIMENTO de 5 mm por metro até o CONDUTOR, porta seca (39 s, `projetos/2026-12-10-calha`). Número reconferido 10/12: mínimo 0,5% = 5 mm/m (NBR 10844; USP e-disciplinas, Prefeitura de BH, ArchDaily). Fontes: https://edisciplinas.usp.br/pluginfile.php/4535394/mod_resource/content/6/%C3%81guas%20Pluviais%202019%20SQ.pdf · https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/obras-e-infraestrutura/vale-esse-cap31-251113-1.pdf
 - **09/12/2026 (qua)** — Ferro na viga: viga só de concreto enverga e quebra no meio, em cima apertado/embaixo puxado e racha, ARMADURA embaixo, ESTRIBOS, ferro escondido longe da chuva (39 s, `projetos/2026-12-09-ferro-viga`). Sem números.
 - **09/12/2026 (qua)** — Ponte estaiada de SP: rio Pinheiros sem pilares, pista sem apoio cai, ESTAIS, MASTRO em X de 138 m (= prédio de 46 andares), cabos dos dois lados equilibram, 144 estais e duas pistas curvas (40 s, `projetos/2026-12-09-ponte-estaiada`). Números reconferidos em 09/12: 138 m, 144 estais, inaugurada 10/05/2008 (prefeitura.sp.gov.br/noticias/125744, Confea, Wikipedia).
 - **18/11/2026 (qua)** — Parede com janela: amarração, verga, contraverga, transpasse e cinta de amarração (63 s, `projetos/2026-11-18-verga-contraverga`). Número usado: transpasse de 30 cm para cada lado (SINAPI/Caixa; NBR 8545 citada com mínimo de 20 cm — falamos "uns 30"). Fontes reconferidas em 18/11: SINAPI caderno técnico, Sienge, Lar Pontual (30 cm cada lado).
@@ -28,15 +30,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **07/12/2026 (seg)** — Cristo Redentor: braços sem nada embaixo, pedra maciça pesaria demais e o braço quebraria no ombro, esqueleto oco de CONCRETO ARMADO, cada braço é uma viga em BALANÇO segurada pelo ferro de cima, pele de triângulos de PEDRA-SABÃO, para-raios na cabeça e nos braços (42 s, `projetos/2026-12-07-cristo`). Números reconferidos 07/12: 30 m + 8 m de pedestal, 28 m de braço a braço, desde 1931 (New7Wonders via Cultura Genial/Toda Matéria, Wikipedia). Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-franca-confira-essa-e-outras-curiosidades-sobre-o-cristo-redentor · https://structurae.net/en/structures/christ-the-redeemer
 
 ## Próximos
-Ordem revista na Tarefa C de 06/12: próximos = caixa de gordura (casa), calha (casa), rufo (casa); próxima grande obra = MASP. One Tower foi pro fim (estacas ainda ⚠️).
-
-### 26. Caixa de gordura — por que a pia não entope (casa)
-Corrente: gordura quente desce líquida pelo cano → esfria e endurece grudando no cano → entope → CAIXA DE GORDURA: a gordura boia, a água sai por baixo → tampa para limpar de tempos em tempos. Sem números.
-
-### 27. Calha — a inclinação que ninguém vê (casa)
-Corrente: chuva desce do telhado e cai na porta → calha embaixo do beiral junta a água → calha reta empoça, transborda e enferruja → calha levemente inclinada para o cano (condutor) → água corre sozinha até o chão.
-- ✅ caimento mínimo de 0,5% = 5 mm a cada metro (NBR 10844; USP e-disciplinas, Prefeitura de BH). Etiqueta "• 5 mm POR METRO".
-Fontes: https://edisciplinas.usp.br/pluginfile.php/4535394/mod_resource/content/6/%C3%81guas%20Pluviais%202019%20SQ.pdf · https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/obras-e-infraestrutura/vale-esse-cap31-251113-1.pdf
+Ordem revista na Tarefa C de 06/12: próximos = rufo (casa), caimento do box (casa), laje/teste da piscininha (casa); próxima grande obra = MASP (sex 11/12). Caixa de gordura e calha feitas em 10/12. One Tower foi pro fim (estacas ainda ⚠️).
 
 ### 20. Rufo — parede encostada no telhado (casa)
 Corrente: telhado encosta numa parede mais alta → chuva escorre pela parede e entra no encontro → mancha e goteira dentro → chapa dobrada presa na parede por cima da telha (RUFO) → água pula para cima da telha → parede seca. Sem números.

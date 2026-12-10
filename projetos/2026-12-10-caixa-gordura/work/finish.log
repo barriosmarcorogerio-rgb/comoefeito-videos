@@ -1,0 +1,6 @@
+captions ok 1170
+format|duration=38.194000|size=19586330
+--- QA (vazio = sem trechos pretos/congelados)
+    I:         -14.7 LUFS
+-rw-r--r-- 1 root root  4522499 Dec 10 07:20 out/2026-12-10-caixa-gordura-yt.mp4
+-rw-r--r-- 1 root root 19586330 Dec 10 07:20 out/2026-12-10-caixa-gordura.mp4
