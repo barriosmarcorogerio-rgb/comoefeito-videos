@@ -337,7 +337,13 @@
   "video_yt": "videos/2026-12-09-ponte-estaiada-yt.mp4",
   "thumb": "videos/2026-12-09-ponte-estaiada-thumb.jpg",
   "cover_ms": 38333,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-10T15:08:42Z",
+  "yt_ok": true,
+  "yt_exec": "49f71c375ba44b0784a03f7891769db1",
+  "ig_ok": true,
+  "ig_id": "18129121969901488",
+  "ig_permalink": "https://www.instagram.com/reel/DgxcIYtCVQ9/"
  },
  {
   "data": "2026-12-10",

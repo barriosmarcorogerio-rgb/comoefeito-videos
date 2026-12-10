@@ -10,36 +10,38 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 - **O que mudou no processo**: (1) mascote some junto com o corte de câmera (regra no PIPELINE/ESTILO — evitou 3 re-renders); (2) `template/captions.py` só pinta de amarelo o nome técnico inteiro em sequência (testado com as palavras do fio terra); (3) capa sem etiqueta na cabeça + quadro descido; (4) backlog reposto para 20 (12 novas: 9 casa, 3 grandes obras, números conferidos e fontes) e reordenado.
 - **Ritmo/cotas**: TTS 1 pedido por vídeo, nenhum 429 na semana; Make ~10 chamadas (publicação + métricas), dentro do plano grátis; render 3,2–4 s/quadro, dois renders em paralelo funcionaram (≈ 75 min cada). **Ritmo de 2 vídeos/dia se manteve — sem recomendação de mudança.**
 
-## Tabela por vídeo (atualizada 09/12/2026 12h12 de Brasília)
+## Tabela por vídeo (atualizada 10/12/2026 12h10 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
 | 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~18 dias |
 | 19/11 | Laje treliçada (Por que a laje não cai?) | 51 s | 19 / 0 / 0 | 103 / 0 | ~17 dias |
-| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | **243 / 1** | ~10 dias |
-| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~9 dias |
-| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 100 / 0 | ~8,7 dias |
-| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 63 / 0 | ~3,7 dias |
-| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 14 / 0 / 0 | 35 / 0 | ~3 dias |
+| 26/11 | Escada — YT 21udFUExLCM · IG DgOMmmKxR45 | 46 s | 2 / 0 / 0 | 243 / 1 | ~13,7 dias |
+| 27/11 | Muro de arrimo — YT Xr85aS9sx8U · IG DgP99dFzYC2 | 38 s | 17 / 0 / 0 | 58 / 0 | ~13,0 dias |
+| 27/11 | Ponte Rio-Niterói — YT foC6bXjndCc · IG DgQxXXpvpiW | 35 s | 1 / 0 / 0 | 101 / 0 | ~12,7 dias |
+| 02/12 | Caixa d'água — IG DgdpVZ7Rckd | 39 s | 8 / 0 / 0 | 62 / 0 | ~7,7 dias |
+| 03/12 | Itaipu — IG DgfaxXmhECU | 50 s | 6 / 0 / 0 | 35 / 0 | ~7,0 dias |
 | 03/12 | Fundação — IG DggOGf6x-TG | 47 s | 9 / 0 / 0 | 7 / 0 | ~2,7 dias |
-| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 16 / 0 / 0 | 45 / 0 | ~48 h |
-| 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~40 h |
+| 04/12 | Telhado — IG Dgh_c3UB_ZZ | 40 s | 22 / 0 / 0 | 45 / 0 | ~6,0 dias |
+| 04/12 | Pingadeira (19h37) — IG DgizAjmBAEj | 39 s | 2 / 0 / 0 | 42 / 0 | ~5,7 dias |
 | 05/12 | Túnel imerso — IG DgkkQFGOo-X | 49 s | 6 / 0 / 0 | 36 / 0 | ~4 dias |
-| 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 45 / 0 | ~3,7 dias |
-| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | **32** / 0 / 0 | **60 / 0** | ~3 dias |
-| 06/12 | Sifão (19h37) — IG Dgn8fuutLPf | 42 s | 5 / 0 / 0 | 44 / 0 | ~2,7 dias |
-| 07/12 | Fio terra — IG Dgpt4aBBsp1 | 37 s | 3 / 0 / 0 | 14 / 0 | ~48 h |
-| 07/12 | Disjuntor (19h37, CTA de teste) — IG DgqhQSkg_8R | 37 s | 2 / 0 / 0 | 35 / 0 | ~40 h |
-| 09/12 | Cristo Redentor — IG Dgu3cOYg_HQ | 42 s | (publicado agora) | (publicado agora) | 0 h |
+| 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 45 / 0 | ~4,7 dias |
+| 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | 34 / 0 / 0 | 60 / 0 | ~4,0 dias |
+| 06/12 | Sifão (19h37) — IG Dgn8fuutLPf | 42 s | 5 / 0 / 0 | 44 / 0 | ~3,7 dias |
+| 07/12 | Fio terra — IG Dgpt4aBBsp1 | 37 s | 4 / 0 / 0 | 14 / 0 | ~3,0 dias |
+| 07/12 | Disjuntor (19h37, CTA de teste) — IG DgqhQSkg_8R | 37 s | 2 / 0 / 0 | 35 / 0 | ~65 h |
+| 09/12 | Cristo Redentor — IG Dgu3cOYg_HQ | 42 s | 3 / 0 / 0 | 58 / 0 | ~24 h |
+| 09/12 | Ferro na viga (19h37, CTA casa) — IG Dgvq1EYpXNg | 39 s | 4 / 0 / 0 | 55 / 0 | ~16 h |
+| 10/12 | Ponte estaiada — IG DgxcIYtCVQ9 | 40 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 152 views no total, 17 vídeos (com o Cristo e o teste de 17/11).
+Canal YouTube: 0 inscritos, 19 vídeos (com a ponte estaiada e o teste de 17/11); vídeos novos seguem com 0–6 views.
 
-**Conclusões (09/12)**
-1. O fio terra ("Por que a tomada tem TRÊS buracos?") foi o pior da semana no Instagram (14 likes em 48 h) — capa e gancho mostram só a tomada branca (pouca cena, pouco problema visível). O chapisco continua o melhor (60 likes e 32 views no YouTube): o problema acontecendo na tela (reboco caindo) segura mais que um objeto parado.
-2. Disjuntor (35 em 40 h, 1º com o CTA "JÁ VIU ISSO NA SUA CASA?") ficou na média baixa e ainda sem comentário — cedo para julgar o CTA; continua o teste até domingo.
-3. A sessão ficou parada de 08/12 05h37 a 09/12 15h08 (produção de 08/12 e as publicações B/B2 de 08/12 e a produção de 09/12 não rodaram): o canal ficou 1,5 dia sem post. Hoje: Cristo publicado e produção de recuperação feita logo depois para não deixar 19h37 vazio.
+**Conclusões (10/12)**
+1. Cristo (58 likes em 24 h) e ferro na viga (55 em 16 h) estão entre os melhores do Instagram desde o chapisco — depois do buraco de 1,5 dia, a volta do ritmo foi bem recebida. Grande obra famosa (Cristo) e "problema visível" (viga quebrando) seguem rendendo mais que objeto parado (fio terra, 14).
+2. YouTube continua parado: 2–5 views por vídeo novo, 0 likes e 0 comentários; só o chapisco (34) saiu da curva. O Instagram é onde está o público.
+3. Teste do CTA ("JÁ VIU ISSO NA SUA CASA?" / "QUAL EU CONSTRUO AGORA?"): ainda 0 comentários com texto nas duas redes depois de 4 vídeos; avaliação no domingo 13/12.
 
 ## Pedidos dos comentários
-(nenhum — 09/12: 0 comentários com texto no YouTube e no Instagram)
+(nenhum — 10/12: 0 comentários com texto no YouTube e no Instagram)
 
 ## Registro
 - 17/11/2026 — **teste privado** "Por que a parede racha em cima da janela? (teste)" (12 s, verga) publicado como PRIVADO no YouTube (id 4U6ik76eFoA, categoria 27 Educação, capa aplicada; Make execução fbc657f5…, 4 operações, sem erro). Instagram não testado (sem post privado). Confirmado pelo webhook que caiu no canal @aprendacomoefeitobr. Primeiro vídeo real: produção qua 18/11 6h53, publicação 12h07.
@@ -93,3 +95,4 @@ Canal YouTube: 0 inscritos, 152 views no total, 17 vídeos (com o Cristo e o tes
 - 09/12/2026 — produção de recuperação (2 vídeos): "Por que a viga de concreto tem FERRO dentro?" (ferro na viga, casa; 39 s; YT 4,6 MB) e "Como essa ponte fica PENDURADA no ar?" (ponte estaiada SP, grande obra; 40 s; YT 4,6 MB). Renders em paralelo (~3 s/quadro cada), sem avisos de mascote cortado. Correções na prévia: mascote fora do quadro nos planos abertos da viga (movido e câmera recentrada); pés cortados e mascote invisível no plano lateral da ponte (posto em cima da pista). Números da ponte reconferidos (138 m, 144 estais, 2008). Fila: ferro na viga (hoje 19h37), ponte (amanhã 12h07).
 - 09/12/2026 19h38 (B2) — **publicado** "Por que a viga de concreto tem FERRO dentro? #shorts" (ferro na viga, CTA casa): YouTube via Make (execução 91607457…, status 1), Instagram https://www.instagram.com/reel/Dgvq1EYpXNg/. Antes: sem execução nova no cenário desde 15:08 UTC e ferro na viga ausente do Instagram. Na fila: ponte estaiada para amanhã 12h07.
 - 10/12/2026 — produção (qui, 2 casa): "Por que a pia da cozinha ENTOPE do nada?" (caixa de gordura; 38 s; YT 4,5 MB) e "Por que a chuva cai bem na sua PORTA?" (calha; 39 s; YT 4,2 MB; 5 mm/m reconferido na web). Renders em paralelo (~4,2 s/quadro), sem avisos de mascote cortado no render final. Correções na prévia: água da pia escondida pelo armário, mascote cortado no plano aberto do quintal, telhado inclinado ao contrário, cue 'é'≈'e' errado na calha, ferrugem pouco visível. Fila: ponte (hoje 12h07), caixa de gordura (hoje 19h37), calha (amanhã 12h07).
+- 10/12/2026 12h08 (B) — **publicado** "Como essa ponte fica PENDURADA no ar? #shorts" (ponte estaiada, grande obra): YouTube via Make (execução 49f71c37…, status 1), Instagram https://www.instagram.com/reel/DgxcIYtCVQ9/. Antes: última execução do cenário 09/12 22:37 e ponte ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: caixa de gordura (hoje 19h37), calha (amanhã 12h07).
