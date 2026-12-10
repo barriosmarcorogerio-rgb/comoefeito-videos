@@ -355,7 +355,13 @@
   "video_yt": "videos/2026-12-10-caixa-gordura-yt.mp4",
   "thumb": "videos/2026-12-10-caixa-gordura-thumb.jpg",
   "cover_ms": 2500,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-10T22:38:30Z",
+  "yt_ok": true,
+  "yt_exec": "fc5627e21f7f42dbbb086d7f7fda19d3",
+  "ig_ok": true,
+  "ig_id": "18194958616417265",
+  "ig_permalink": "https://www.instagram.com/reel/DgyPpBFh02G/"
  },
  {
   "data": "2026-12-10",
