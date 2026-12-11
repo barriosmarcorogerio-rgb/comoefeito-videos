@@ -5,6 +5,8 @@ Formato: corrente "Se você… / Mas… / Então você… / Esse é o…" (ver `
 Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domingo.
 
 ## Já publicados
+- **11/12/2026 (sex)** — Rufo: goteira no canto onde o telhado encosta numa parede mais alta, chuva escorre pela parede e acha a fresta, massa seca e racha, chapa de metal dobrada em L (RUFO) com uma ponta num corte na parede e a outra por cima da telha, água pula para a telha, canto seco (42 s, `projetos/2026-12-11-rufo`). Sem números.
+- **11/12/2026 (sex)** — MASP: praça vazia embaixo do museu, mirante da Paulista não podia sumir, prédio sem apoio no meio desaba, 4 pilares só nas pontas, VÃO LIVRE de 74 m, duas vigas de CONCRETO PROTENDIDO (cabos esticados, não enverga), andar de baixo pendurado por tirantes, praça vazia desde 1968 (43 s, `projetos/2026-12-11-masp`). Números reconferidos 11/12: ~74 m, 4 pilares, 2 vigas protendidas, 1968, Lina Bo Bardi + Figueiredo Ferraz. Fontes: https://www.correiobraziliense.com.br/cbradar/como-foi-construido-o-vao-livre-do-masp/ · https://edisciplinas.usp.br/pluginfile.php/4401490/mod_resource/content/1/Estudo%20de%20caso%20-%20MASP.pdf · https://www.getty.edu/foundation/pdfs/kim/masp_%20sao_paulo_port.pdf
 - **10/12/2026 (qui)** — Caixa de gordura: pia entope, gordura quente desce pelo cano, esfria e vira pasta dura, gruda camada por camada, CAIXA DE GORDURA no caminho, gordura boia, água sai pelo cano mergulhado, tampa para tirar a crosta (38 s, `projetos/2026-12-10-caixa-gordura`). Sem números.
 - **10/12/2026 (qui)** — Calha: chuva despenca na porta, CALHA junta a água do telhado, calha retinha empoça/transborda/enferruja, CAIMENTO de 5 mm por metro até o CONDUTOR, porta seca (39 s, `projetos/2026-12-10-calha`). Número reconferido 10/12: mínimo 0,5% = 5 mm/m (NBR 10844; USP e-disciplinas, Prefeitura de BH, ArchDaily). Fontes: https://edisciplinas.usp.br/pluginfile.php/4535394/mod_resource/content/6/%C3%81guas%20Pluviais%202019%20SQ.pdf · https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/obras-e-infraestrutura/vale-esse-cap31-251113-1.pdf
 - **09/12/2026 (qua)** — Ferro na viga: viga só de concreto enverga e quebra no meio, em cima apertado/embaixo puxado e racha, ARMADURA embaixo, ESTRIBOS, ferro escondido longe da chuva (39 s, `projetos/2026-12-09-ferro-viga`). Sem números.
@@ -30,10 +32,7 @@ Pedidos dos comentários ("QUAL A PRÓXIMA? 👇") entram aqui na tarefa de domi
 - **07/12/2026 (seg)** — Cristo Redentor: braços sem nada embaixo, pedra maciça pesaria demais e o braço quebraria no ombro, esqueleto oco de CONCRETO ARMADO, cada braço é uma viga em BALANÇO segurada pelo ferro de cima, pele de triângulos de PEDRA-SABÃO, para-raios na cabeça e nos braços (42 s, `projetos/2026-12-07-cristo`). Números reconferidos 07/12: 30 m + 8 m de pedestal, 28 m de braço a braço, desde 1931 (New7Wonders via Cultura Genial/Toda Matéria, Wikipedia). Fontes: https://www.nationalgeographicbrasil.com/historia/2023/07/presente-da-franca-confira-essa-e-outras-curiosidades-sobre-o-cristo-redentor · https://structurae.net/en/structures/christ-the-redeemer
 
 ## Próximos
-Ordem revista na Tarefa C de 06/12: próximos = rufo (casa), caimento do box (casa), laje/teste da piscininha (casa); próxima grande obra = MASP (sex 11/12). Caixa de gordura e calha feitas em 10/12. One Tower foi pro fim (estacas ainda ⚠️).
-
-### 20. Rufo — parede encostada no telhado (casa)
-Corrente: telhado encosta numa parede mais alta → chuva escorre pela parede e entra no encontro → mancha e goteira dentro → chapa dobrada presa na parede por cima da telha (RUFO) → água pula para cima da telha → parede seca. Sem números.
+Ordem revista na Tarefa C de 06/12 (atualizada 11/12): próximos = caimento do box (casa), laje/teste da piscininha (casa), respiro do esgoto (casa); próxima grande obra = Elevador Lacerda (seg 14/12). Rufo e MASP feitos em 11/12. One Tower foi pro fim (estacas ainda ⚠️).
 
 ### 21. Caimento do piso do box (casa)
 Corrente: piso do banheiro reto → água empoça e escorre para a porta → contrapiso inclinado para o ralo (CAIMENTO) → tudo corre para um ponto → impermeabilização embaixo, subindo na parede → água nunca chega no vizinho de baixo. Sem números.
@@ -45,11 +44,6 @@ Corrente: descarga desce com muita água → empurra e puxa o ar do cano → sug
 Corrente: laje sem proteção → chuva infiltra e pinga no quarto → manta impermeável colada, subindo na parede → antes de cobrir, enche a laje de água com os ralos fechados (teste) → se não pingar embaixo, aí sim cobre com a proteção.
 - ✅ lâmina d'água de cerca de 1 cm por 72 horas (três dias) com ralos fechados (prática citada em trabalhos acadêmicos e guias; a norma de referência varia entre NBR 9575/15575 — falar "três dias", sem citar norma).
 Fontes: https://larpontual.com.br/portal/como-resolver-infiltracao-na-laje · https://fei.edu.br/sites/sicfei/2019/civil/SICFEI_2019_paper_170.pdf
-
-### 23. MASP — o prédio pendurado sobre o vazio (grande obra)
-Corrente: terreno da Paulista precisava ficar livre (mirante para o centro) → prédio em cima, sem nada embaixo → 4 pilares só nas pontas → vão enorme: duas vigas gigantes de concreto protendido (cabos de aço esticados por dentro) → o andar de baixo fica pendurado nas vigas → praça coberta embaixo.
-- ✅ vão livre de cerca de 74 m, 4 pilares, 2 vigas de concreto protendido, inaugurado em 1968, projeto de Lina Bo Bardi com o engenheiro Figueiredo Ferraz (Correio Braziliense, USP e-disciplinas estudo de caso, Getty Keeping It Modern).
-Fontes: https://www.correiobraziliense.com.br/cbradar/como-foi-construido-o-vao-livre-do-masp/ · https://edisciplinas.usp.br/pluginfile.php/4401490/mod_resource/content/1/Estudo%20de%20caso%20-%20MASP.pdf · https://www.getty.edu/foundation/pdfs/kim/masp_%20sao_paulo_port.pdf
 
 ### 29. Por que molham o concreto depois de pronto? (casa)
 Corrente: concreto seca ao sol → a água some antes de o cimento reagir → racha e fica fraco → CURA: manter molhado (ou coberto) nos primeiros dias → o cimento reage devagar e endurece de verdade.

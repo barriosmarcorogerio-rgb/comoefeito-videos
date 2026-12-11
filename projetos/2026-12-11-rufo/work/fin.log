@@ -1,0 +1,5 @@
+format|duration=42.804000|size=26347239
+--- QA (vazio = sem trechos pretos/congelados)
+    I:         -14.9 LUFS
+-rw-r--r-- 1 root root  4538321 Dec 11 07:17 out/2026-12-11-rufo-yt.mp4
+-rw-r--r-- 1 root root 26347239 Dec 11 07:17 out/2026-12-11-rufo.mp4
