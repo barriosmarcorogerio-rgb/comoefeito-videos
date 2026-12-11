@@ -373,7 +373,13 @@
   "video_yt": "videos/2026-12-10-calha-yt.mp4",
   "thumb": "videos/2026-12-10-calha-thumb.jpg",
   "cover_ms": 2133,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-11T15:12:17Z",
+  "yt_ok": true,
+  "yt_exec": "097b69731499492898ea1554aa9f7349",
+  "ig_ok": true,
+  "ig_id": "17971633305037348",
+  "ig_permalink": "https://www.instagram.com/reel/Dg0BVEcpwm5/"
  },
  {
   "data": "2026-12-11",

@@ -10,7 +10,7 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 - **O que mudou no processo**: (1) mascote some junto com o corte de câmera (regra no PIPELINE/ESTILO — evitou 3 re-renders); (2) `template/captions.py` só pinta de amarelo o nome técnico inteiro em sequência (testado com as palavras do fio terra); (3) capa sem etiqueta na cabeça + quadro descido; (4) backlog reposto para 20 (12 novas: 9 casa, 3 grandes obras, números conferidos e fontes) e reordenado.
 - **Ritmo/cotas**: TTS 1 pedido por vídeo, nenhum 429 na semana; Make ~10 chamadas (publicação + métricas), dentro do plano grátis; render 3,2–4 s/quadro, dois renders em paralelo funcionaram (≈ 75 min cada). **Ritmo de 2 vídeos/dia se manteve — sem recomendação de mudança.**
 
-## Tabela por vídeo (atualizada 10/12/2026 12h10 de Brasília)
+## Tabela por vídeo (atualizada 11/12/2026 12h15 de Brasília)
 | Data | Vídeo | Duração | YouTube (views / likes / coment.) | Instagram (likes / coment.) | Horas desde publicação |
 |---|---|---|---|---|---|
 | 18/11 | Verga (Por que a parede racha em cima da janela?) | 63 s | 13 / 0 / 0 | 119 / 0 | ~18 dias |
@@ -27,21 +27,23 @@ Atualizado pelas tarefas B (seg/qua/sex 12h) e C (domingo). Comentários são da
 | 05/12 | Junta de dilatação (19h37) — IG DglXskCtgzo | 39 s | 0 / 0 / 0 | 45 / 0 | ~4,7 dias |
 | 06/12 | Chapisco — IG DgnJJXOyEWF | 39 s | 34 / 0 / 0 | 60 / 0 | ~4,0 dias |
 | 06/12 | Sifão (19h37) — IG Dgn8fuutLPf | 42 s | 5 / 0 / 0 | 44 / 0 | ~3,7 dias |
-| 07/12 | Fio terra — IG Dgpt4aBBsp1 | 37 s | 4 / 0 / 0 | 14 / 0 | ~3,0 dias |
-| 07/12 | Disjuntor (19h37, CTA de teste) — IG DgqhQSkg_8R | 37 s | 2 / 0 / 0 | 35 / 0 | ~65 h |
-| 09/12 | Cristo Redentor — IG Dgu3cOYg_HQ | 42 s | 3 / 0 / 0 | 58 / 0 | ~24 h |
-| 09/12 | Ferro na viga (19h37, CTA casa) — IG Dgvq1EYpXNg | 39 s | 4 / 0 / 0 | 55 / 0 | ~16 h |
-| 10/12 | Ponte estaiada — IG DgxcIYtCVQ9 | 40 s | (publicado agora) | (publicado agora) | 0 h |
+| 07/12 | Fio terra — IG Dgpt4aBBsp1 | 37 s | 4 / 0 / 0 | 14 / 0 | ~4,0 dias |
+| 07/12 | Disjuntor (19h37, CTA de teste) — IG DgqhQSkg_8R | 37 s | 2 / 0 / 0 | 35 / 0 | ~3,7 dias |
+| 09/12 | Cristo Redentor — IG Dgu3cOYg_HQ | 42 s | 3 / 0 / 0 | 58 / 0 | ~48 h |
+| 09/12 | Ferro na viga (19h37, CTA casa) — IG Dgvq1EYpXNg | 39 s | 11 / 0 / 0 | 56 / 0 | ~41 h |
+| 10/12 | Ponte estaiada — IG DgxcIYtCVQ9 | 40 s | 1 / 0 / 0 | 42 / 1 (sem texto visível) | ~24 h |
+| 10/12 | Caixa de gordura (19h37, CTA casa) — IG DgyPpBFh02G | 38 s | 1 / 0 / 0 | 41 / 0 | ~17 h |
+| 11/12 | Calha (CTA casa) — IG Dg0BVEcpwm5 | 39 s | (publicado agora) | (publicado agora) | 0 h |
 
-Canal YouTube: 0 inscritos, 19 vídeos (com a ponte estaiada e o teste de 17/11); vídeos novos seguem com 0–6 views.
+Canal YouTube: 0 inscritos, 21 vídeos, 177 views no total; vídeos novos seguem com 0–11 views.
 
-**Conclusões (10/12)**
-1. Cristo (58 likes em 24 h) e ferro na viga (55 em 16 h) estão entre os melhores do Instagram desde o chapisco — depois do buraco de 1,5 dia, a volta do ritmo foi bem recebida. Grande obra famosa (Cristo) e "problema visível" (viga quebrando) seguem rendendo mais que objeto parado (fio terra, 14).
-2. YouTube continua parado: 2–5 views por vídeo novo, 0 likes e 0 comentários; só o chapisco (34) saiu da curva. O Instagram é onde está o público.
-3. Teste do CTA ("JÁ VIU ISSO NA SUA CASA?" / "QUAL EU CONSTRUO AGORA?"): ainda 0 comentários com texto nas duas redes depois de 4 vídeos; avaliação no domingo 13/12.
+**Conclusões (11/12)**
+1. Instagram estável na faixa de 40–60 likes por Reel nas primeiras 24–48 h (Cristo 58, ferro 56, ponte 42, caixa de gordura 41 em 17 h). Nenhum vídeo novo passou dos 60; os campeões seguem antigos (escada 243, verga 119).
+2. YouTube continua parado (0–11 views, 0 likes, 0 comentários, 0 inscritos); o ferro na viga (11) foi o melhor da semana lá. O Instagram é onde está o público.
+3. Teste do CTA: 1 comentário contado na ponte estaiada, mas sem texto visível pela API (oculto ou apagado); fora isso, 0 comentários com texto em 6 vídeos com CTA. Avaliação no domingo 13/12.
 
 ## Pedidos dos comentários
-(nenhum — 10/12: 0 comentários com texto no YouTube e no Instagram)
+(nenhum — 11/12: 0 comentários com texto no YouTube e no Instagram; 1 comentário contado na ponte estaiada sem texto retornado pela API)
 
 ## Registro
 - 17/11/2026 — **teste privado** "Por que a parede racha em cima da janela? (teste)" (12 s, verga) publicado como PRIVADO no YouTube (id 4U6ik76eFoA, categoria 27 Educação, capa aplicada; Make execução fbc657f5…, 4 operações, sem erro). Instagram não testado (sem post privado). Confirmado pelo webhook que caiu no canal @aprendacomoefeitobr. Primeiro vídeo real: produção qua 18/11 6h53, publicação 12h07.
@@ -98,3 +100,4 @@ Canal YouTube: 0 inscritos, 19 vídeos (com a ponte estaiada e o teste de 17/11)
 - 10/12/2026 12h08 (B) — **publicado** "Como essa ponte fica PENDURADA no ar? #shorts" (ponte estaiada, grande obra): YouTube via Make (execução 49f71c37…, status 1), Instagram https://www.instagram.com/reel/DgxcIYtCVQ9/. Antes: última execução do cenário 09/12 22:37 e ponte ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: caixa de gordura (hoje 19h37), calha (amanhã 12h07).
 - 10/12/2026 19h38 (B2) — **publicado** "Por que a pia da cozinha ENTOPE do nada? #shorts" (caixa de gordura, CTA casa): YouTube via Make (execução fc5627e2…, status 1), Instagram https://www.instagram.com/reel/DgyPpBFh02G/. Antes: última execução do cenário 10/12 15:07 UTC e caixa de gordura ausente do Instagram. Na fila: calha (amanhã 12h07).
 - 11/12/2026 — produção (sex, casa + grande obra): "Por que a goteira aparece bem no CANTO da parede?" (rufo; 43 s; YT 4,5 MB) e "Como esse museu FLUTUA em cima de uma praça vazia?" (MASP; 43 s; YT 4,5 MB; 74 m, 4 pilares, concreto protendido, 1968 reconferidos na web). Renders em paralelo (~3,6 s/quadro), sem avisos de mascote cortado. Correções: chuva aparecendo dentro do corte do rufo, câmeras perto demais para obra de 74 m em retrato, prédios da cidade tapando a câmera, neblina lavando os aéreos, fundo do museu verde-oliva, e (só vista no qa_sheet final) cue 'esse' pegando o "esse" do gancho → plano dos 74 m errado; corrigido e re-render dos quadros 0–735. Lição: palavra de cue que também aparece no gancho precisa de n=2. Fila: calha (hoje 12h07), rufo (hoje 19h37), MASP (seg 14/12 12h07).
+- 11/12/2026 12h12 (B) — **publicado** "Por que a chuva cai bem na sua PORTA? #shorts" (calha, CTA casa): YouTube via Make (execução 097b6973…, status 1), Instagram https://www.instagram.com/reel/Dg0BVEcpwm5/. Antes: última execução do cenário 10/12 22:37 UTC e calha ausente do Instagram. Métricas: 1 chamada ao webhook. Na fila: rufo (hoje 19h37), MASP (seg 14/12 12h07).
