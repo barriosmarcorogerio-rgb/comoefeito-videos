@@ -18,7 +18,7 @@ export default {
     const c = (k, w, n = 1) => (C[k] = cue(w, n));
     c('e1', 'segredo'); C.e1 -= 0.16; c('vigas1', 'vigas', 1); c('terreno', 'terreno'); c('mirante', 'mirante'); c('vista', 'vista'); c('sumir', 'sumir');
     c('entao', 'então'); c('sobe', 'sobe'); c('embaixo1', 'embaixo', 1); c('so1', 'só', 1); c('desaba', 'desaba'); C.a = cue('solucao') - 0.18;
-    c('quatro1', 'quatro', 1); c('pontas', 'pontas'); c('entre', 'entre'); c('setenta', 'setenta'); c('esse', 'esse'); c('vao', 'vão'); c('em', 'em', 2);
+    c('quatro1', 'quatro', 1); c('pontas', 'pontas'); c('entre', 'entre'); c('setenta', 'setenta'); c('esse', 'esse', 2); c('vao', 'vão'); c('em', 'em', 2);
     c('vigas2', 'vigas', 2); c('ponta', 'ponta'); c('elas', 'elas'); c('concreto1', 'concreto', 1); c('esticados', 'esticados'); c('os', 'os');
     c('reta', 'reta'); c('enverga', 'enverga'); C.eAndar = cue('andar') - 0.14; c('pendurado', 'pendurado'); c('tirantes', 'tirantes');
     c('por3', 'por', 3); c('vazia', 'vazia'); c('desde', 'desde');
@@ -72,7 +72,7 @@ export default {
       k(C.so1 - 0.17, [-108, 38, 44], [0, 10, 0], 42), k(C.a - 0.2, [-102, 36, 44], [0, 10, 0], 42),                  // desaba
       k(C.a - 0.17, [104, 30, 40], [0, 13, 0], 42), k(C.entre - 0.2, [98, 29, 42], [0, 13, 0], 42),                   // 4 pilares
       k(C.entre - 0.17, [-96, 22, 42], [0, 9, 4], 42), k(C.esse - 0.2, [-90, 21, 42], [0, 9, 4], 42),                 // 74 m
-      k(C.esse - 0.17, [UX + 9, 1.6, UZ + 11], [UX - 18, 6, UZ - 4], 60), k(C.em - 0.2, [UX + 8, 1.5, UZ + 10], [UX - 18, 6.5, UZ - 4], 60), // VÃO LIVRE
+      k(C.esse - 0.17, [UX + 9, 1.6, UZ + 11], [UX - 4, 5, UZ - 6], 60), k(C.em - 0.2, [UX + 8, 1.5, UZ + 10], [UX - 4, 5.5, UZ - 6], 60), // VÃO LIVRE
       k(C.em - 0.17, [100, 62, 42], [0, BY - 4, 0], 42), k(C.elas - 0.2, [94, 60, 44], [0, BY - 4, 0], 42),                    // vigas chegando
       k(C.elas - 0.17, [14, BY + 2, PZ + 16], [0, BY, PZ], 50), k(C.os - 0.2, [6, BY + 1.5, PZ + 14], [0, BY, PZ], 50), // concreto protendido
       k(C.os - 0.17, [-12, BY + 6, PZ + 44], [0, BY - 1, PZ], 50), k(C.eAndar - 0.2, [-6, BY + 6, PZ + 42], [0, BY - 1, PZ], 50), // não enverga
@@ -112,7 +112,7 @@ export default {
     cableM.emissiveIntensity = 0.6 * tight * (t < C.eAndar - 0.2 ? 1 : 0);
     arUp.visible = t >= C.reta - 0.3 && t < C.eAndar - 0.2;
     // vão livre
-    span.visible = t >= C.setenta - 0.1 && t < C.em - 0.2;
+    span.visible = t >= C.setenta - 0.1 && t < C.esse - 0.2;
     // tirantes
     const tIn = K.ease(K.prog(t, C.pendurado - 0.15, 0.6));
     ties.forEach((tr, i) => { const show = built || t >= C.tirantes - 0.3 || final && tIn > 0; const a = built || t >= C.por3 - 0.17 ? 1 : tIn; tr.visible = (built || final) && a > 0.02 && show;
