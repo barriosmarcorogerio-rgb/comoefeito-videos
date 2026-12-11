@@ -391,7 +391,13 @@
   "video_yt": "videos/2026-12-11-rufo-yt.mp4",
   "thumb": "videos/2026-12-11-rufo-thumb.jpg",
   "cover_ms": 16000,
-  "publicado": false
+  "publicado": true,
+  "publicado_em": "2026-12-11T22:38:52Z",
+  "yt_ok": true,
+  "yt_exec": "7d4c4ae5c95e421fb3eec7a776ac66d4",
+  "ig_ok": true,
+  "ig_id": "17970721014231639",
+  "ig_permalink": "https://www.instagram.com/reel/Dg00fB0hBMZ/"
  },
  {
   "data": "2026-12-11",
