@@ -1,5 +1,5 @@
-format|duration=43.489000|size=29169909
+format|duration=43.489000|size=31605861
 --- QA (vazio = sem trechos pretos/congelados)
     I:         -15.0 LUFS
--rw-r--r-- 1 root root  4520423 Dec 11 07:19 out/2026-12-11-masp-yt.mp4
--rw-r--r-- 1 root root 29169909 Dec 11 07:18 out/2026-12-11-masp.mp4
+-rw-r--r-- 1 root root  4523542 Dec 11 07:48 out/2026-12-11-masp-yt.mp4
+-rw-r--r-- 1 root root 31605861 Dec 11 07:47 out/2026-12-11-masp.mp4
